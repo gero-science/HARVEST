@@ -647,5 +647,6 @@ class BioactivityExtractor:
             PY2OPSIN_AVAILABLE,
             py2opsin if PY2OPSIN_AVAILABLE else None,
             logger=self.logger,
+            cdx_data=getattr(doc, "cdx_data", None),
         )
 

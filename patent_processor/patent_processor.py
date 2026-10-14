@@ -78,8 +78,10 @@ class PatentProcessor:
                 self.logger.debug(f"No chem_num found for chemistry node {node.chemistry_id}")
                 continue
             
-            # Get data for this chem_num
-            data = mol_data.get(node.chem_num)
+            # Get data for this chem_num (normalize to zero-padded format
+            # used by MOL filenames, e.g. XML num="6" → "00006")
+            padded = node.chem_num.zfill(5) if node.chem_num.isdigit() else node.chem_num
+            data = mol_data.get(padded) or mol_data.get(node.chem_num)
             if not data:
                 continue
             

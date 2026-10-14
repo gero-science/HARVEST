@@ -1,4 +1,5 @@
-from typing import Dict, List
+import re
+from typing import Any, Dict, List, Optional
 
 from patent_processor import PatentDocument
 from chemistry_rdkit import (
@@ -9,12 +10,20 @@ from chemistry_rdkit import (
 )
 
 
+def _extract_chem_num(chemical_id: str) -> Optional[str]:
+    if not chemical_id:
+        return None
+    match = re.search(r"CHEM-[A-Z]{2}-(\d+)", chemical_id)
+    return match.group(1) if match else None
+
+
 def enrich_with_smiles(
     valid_data: List[Dict],
     doc: PatentDocument,
     py2opsin_available: bool,
     py2opsin_func,
     logger=None,
+    cdx_data: Optional[Dict[str, Dict[str, Any]]] = None,
 ) -> None:
     """Enrich merged rows with SMILES/InChIKey, mutating valid_data in place."""
     if not valid_data:
@@ -296,12 +305,34 @@ def enrich_with_smiles(
                             f"from ChemistryNode {chem_id} (found via {search_method} ID)"
                         )
 
-    total_enriched = enriched_py2opsin + enriched_py2opsin_normalized + enriched_py2opsin_fix_iupac + enriched_chemistry_node
+    enriched_cdx = 0
+    if cdx_data:
+        for item in valid_data:
+            if "molecule_smiles" in item:
+                continue
+            chem_num = _extract_chem_num(item.get("chemical_id"))
+            if not chem_num or chem_num not in cdx_data:
+                continue
+            entry = cdx_data[chem_num]
+            if entry.get("smiles"):
+                item["molecule_smiles"] = entry["smiles"]
+                item["smiles_source"] = "cdx_enrichment"
+                if entry.get("inchikey"):
+                    item["molecule_inchikey"] = entry["inchikey"]
+                enriched_cdx += 1
+                if logger:
+                    logger.debug(
+                        f"Enriched '{item.get('compound') or item.get('compound_IUPAC_name')}' "
+                        f"with SMILES from CDX data (chem_num {chem_num})"
+                    )
+
+    total_enriched = enriched_py2opsin + enriched_py2opsin_normalized + enriched_py2opsin_fix_iupac + enriched_chemistry_node + enriched_cdx
     if total_enriched > 0 and logger:
         logger.info(
             f"Simple Agent 1 enriched {total_enriched}/{len(valid_data)} "
             f"measures with SMILES (py2opsin: {enriched_py2opsin}, "
             f"py2opsin_normalized: {enriched_py2opsin_normalized}, "
             f"py2opsin_fix_iupac: {enriched_py2opsin_fix_iupac}, "
-            f"ChemistryNode: {enriched_chemistry_node})"
+            f"ChemistryNode: {enriched_chemistry_node}, "
+            f"CDX: {enriched_cdx})"
         )

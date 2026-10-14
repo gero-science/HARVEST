@@ -101,7 +101,8 @@ python scripts/download_protein_data.py          # ~2 GB UniProt FASTA, needed f
 python pipeline.py --input-path data/benchmark/patents --output-dir results/benchmark --stages all
 ```
 
-> **Expect ~15 min and ~$14 in LLM costs** for the full 109-patent benchmark.
+> **Expect ~20 min and ~$17 in LLM costs** for the full 109-patent benchmark
+> (via OpenRouter; costs may vary with provider markup).
 
 The benchmark patents are the same 109 used for Figure 3(f) in the paper.
 To reproduce quality metrics after the run, score extraction fidelity against
