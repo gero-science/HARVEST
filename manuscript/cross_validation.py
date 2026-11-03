@@ -181,17 +181,18 @@ def _default_mapping():
 
 def main():
     ap = argparse.ArgumentParser(description="HARVEST vs BindingDB cross-validation (paper Table I)")
-    ap.add_argument('--harvest', required=True, help="HARVEST dataset parquet")
+    ap.add_argument('--harvest', default=os.path.join(_repo_root, 'data', 'HARVEST_202608.parquet'),
+                    help="HARVEST dataset parquet (default: data/HARVEST_202608.parquet)")
     ap.add_argument('--bdb', required=True,
                     help="BindingDB parquet with columns source/uniprot_acc/inchikey_clean/patent_number")
-    ap.add_argument('--mapping', default=None, help="patent_number,application_number CSV "
+    ap.add_argument('--patent-mapping', default=None, help="patent_number,application_number CSV "
                     "(default: curated_data/patent_mapping.csv in repo)")
     a = ap.parse_args()
-    if a.mapping is None:
-        a.mapping = _default_mapping()
+    if a.patent_mapping is None:
+        a.patent_mapping = _default_mapping()
 
     print("Loading BindingDB reference ...")
-    bdb = load_bdb(a.bdb, a.mapping)
+    bdb = load_bdb(a.bdb, a.patent_mapping)
 
     print(f"\nLoading HARVEST: {a.harvest}")
     h = load_harvest(a.harvest)

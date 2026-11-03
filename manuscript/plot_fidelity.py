@@ -13,20 +13,22 @@ Reproduces, from one hand-curated reference table + the HARVEST/BindingDB datase
 
 It first SCORES the reference against HARVEST and BindingDB (compound / UniProt target /
 compound+target / +value-within-2x, per-patent recall and per-record precision), then draws
--- by default the value criterion compares all reference values; set env HARVEST_VALUE_EQ_ONLY=1
-to restrict it to exact '=' reference rows (inequalities/ranges excluded from num+denom) --
-the figures. Matching key ("config C"): TARGET = UniProt entry-name (per-patent, ';'-complex
-expansion); COMPOUND = InChIKey connectivity[:14], row-level OR (gold over its 4 arms, HARVEST
+the figures. By default the value criterion compares all reference values; pass --eq-only
+to restrict it to exact '=' reference rows (inequalities/ranges excluded from num+denom).
+
+Matching key ("config C"): TARGET = UniProt entry-name (per-patent, ';'-complex expansion);
+COMPOUND = InChIKey connectivity[:14], row-level OR (gold over its 4 arms, HARVEST
 InChIKey(clean_smiles), BindingDB inchi_cut).
 
-Inputs: set $HARVEST_PARQUET (required), optional $HARVEST_DATA_DIR (repo root),
-$HARVEST_BDB_PARQUET (default data/full_bdb_chembl_fix.parquet under $HARVEST_DATA_DIR).
-Patent map: curated_data/patent_mapping.csv.
-Reference: curated_data/manual_reference.csv.
-Molecular weight / synthetic accessibility are cached to parquet on first run.
+In addition to the CSV reference, 7 "virtual" patents with no PLI data are included as
+negative controls (HARVEST over-extracted from these; scored as precision=0, recall=NaN):
+  US20120077856A1  US20150072995A1  US20160256437A1  US20180318310A1
+  US20180369249A1  US20220356257A1  US20230102192A1
+Total reference = 105 CSV patents + 7 empty = 112 patents.
 
-Run:  python manuscript/plot_fidelity.py
+Run:  python manuscript/plot_fidelity.py --bdb data/full_bdb_chembl_fix.parquet
 """
+import argparse
 import os
 import re
 import numpy as np
@@ -42,16 +44,33 @@ RDLogger.DisableLog('rdApp.*')
 # ----------------------------------------------------------------------------- paths / constants
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO_ROOT = os.path.dirname(HERE)
-DATA = os.environ.get('HARVEST_DATA_DIR', REPO_ROOT)
-REFERENCE = os.environ.get('HARVEST_REFERENCE', f'{REPO_ROOT}/curated_data/manual_reference.csv')
-BDB = os.environ.get('HARVEST_BDB_PARQUET', f'{DATA}/data/full_bdb_chembl_fix.parquet')
-PMAP = os.environ.get('HARVEST_PATENT_MAP', f'{REPO_ROOT}/curated_data/patent_mapping.csv')
-IKCACHE = f'{DATA}/harvest_inchikey_clean_cache.parquet'
-FIGS = os.environ.get('HARVEST_FIG_DIR', f'{HERE}/figs')
+
+
+def parse_args(argv=None):
+    p = argparse.ArgumentParser(
+        description='HARVEST quality figures: fidelity scoring and property distributions.')
+    p.add_argument('--harvest', default=f'{REPO_ROOT}/data/HARVEST_202608.parquet',
+                   help='Path to the HARVEST parquet (default: data/HARVEST_202608.parquet)')
+    p.add_argument('--reference', default=f'{REPO_ROOT}/curated_data/manual_reference.csv',
+                   help='Gold-reference CSV/TSV (default: curated_data/manual_reference.csv)')
+    p.add_argument('--bdb', default=f'{REPO_ROOT}/data/full_bdb_chembl_fix.parquet',
+                   help='BindingDB parquet (default: data/full_bdb_chembl_fix.parquet)')
+    p.add_argument('--patent-mapping', default=f'{REPO_ROOT}/curated_data/patent_mapping.csv',
+                   help='Patent application→granted mapping CSV')
+    p.add_argument('--output', default=f'{HERE}/figs',
+                   help='Output directory for figures (default: manuscript/figs)')
+    p.add_argument('--per-patent-out', default=f'{HERE}/per_patent_fidelity.csv',
+                   help='Per-patent fidelity CSV output path')
+    p.add_argument('--eq-only', action='store_true',
+                   help='Restrict value criterion to exact "=" reference rows')
+    p.add_argument('--bdb-sample', type=int, default=50_000, metavar='N',
+                   help='Sample N unique BDB SMILES for KDE property plots '
+                        '(0 = use all; default: 50000)')
+    return p.parse_args(argv)
+
+
+ARGS = None          # populated by main(); functions read from this
 PROPCACHE = f'{HERE}/quality_fig_props_cache.parquet'
-PERPATENT_OUT = os.environ.get('HARVEST_PERPATENT_OUT', f'{HERE}/per_patent_fidelity.csv')
-VALUE_EQ_ONLY = os.environ.get('HARVEST_VALUE_EQ_ONLY', '0') == '1'   # opt-in: restrict value criterion to exact '=' reference rows (off by default; the value bar then compares all values)
-os.makedirs(FIGS, exist_ok=True)
 
 MW_H, MW_B = '#1f77b4', '#ff7f0e'   # MW / SA lines (HARVEST / BindingDB)
 AF_H, AF_B = '#0066ff', '#ff4500'   # affinity fill
@@ -78,26 +97,23 @@ def set_style():
 
 
 # ----------------------------------------------------------------------------- load HARVEST/BindingDB ONCE
-def _harvest_parquet_path() -> str:
-    path = os.environ.get('HARVEST_PARQUET')
-    if not path:
-        raise SystemExit(
-            'HARVEST parquet path required: set the HARVEST_PARQUET environment variable.'
-        )
-    return path
-
-
 def load_all():
-    dfh = pd.read_parquet(_harvest_parquet_path(), columns=['patent_number', 'UniProt ID', 'clean_smiles', 'relation',
-                                         'Target accession', 'IC50 (nM)', 'Ki (nM)', 'Kd (nM)', 'EC50 (nM)'])
-    if os.path.exists(BDB):
-        dfb = pd.read_parquet(BDB, columns=['source', 'patent_number', 'smiles', 'inchi_cut', 'uniprot_id',
-                                            'uniprot_acc', 'inchikey_clean', 'activity_type', 'activity_value',
-                                            'activity_relation'])
+    import pyarrow.parquet as pq
+    avail = set(pq.read_schema(ARGS.harvest).names)
+    h_cols = ['patent_number', 'UniProt ID', 'clean_smiles', 'relation',
+              'Target accession', 'IC50 (nM)', 'Ki (nM)', 'Kd (nM)', 'EC50 (nM)']
+    if 'clean_inchi_key' in avail:
+        h_cols.append('clean_inchi_key')
+    dfh = pd.read_parquet(ARGS.harvest, columns=h_cols)
+    if os.path.exists(ARGS.bdb):
+        dfb = pd.read_parquet(ARGS.bdb, columns=[
+            'source', 'patent_number', 'smiles', 'inchi_cut', 'uniprot_id',
+            'uniprot_acc', 'inchikey_clean', 'activity_type', 'activity_value',
+            'activity_relation'])
         dfb = dfb[dfb['source'] == 'bindingdb'].copy()
         dfb['is_us_patent'] = dfb['patent_number'].fillna('').astype(str).str.startswith('US')
     else:
-        print(f'  BDB parquet not found ({BDB}), producing fidelity-only figure')
+        print(f'  BDB parquet not found ({ARGS.bdb}), producing fidelity-only figure')
         dfb = None
     return dfh, dfb
 
@@ -245,8 +261,8 @@ def compute_fidelity(dfh, dfb):
     Writes per_patent_fidelity.csv and returns the DataFrame.
     """
     # --- Load gold reference ---
-    sep = '\t' if str(REFERENCE).endswith('.tsv') else ','
-    gold = pd.read_csv(REFERENCE, sep=sep, dtype=str)
+    sep = '\t' if ARGS.reference.endswith('.tsv') else ','
+    gold = pd.read_csv(ARGS.reference, sep=sep, dtype=str)
     patcol = 'patent_number' if 'patent_number' in gold.columns else 'patent'
     gold = gold.rename(columns={patcol: 'patent_number'})
     gold['uniprot_entry'] = gold['uniprot_id'].str.upper()
@@ -265,7 +281,7 @@ def compute_fidelity(dfh, dfb):
     ]
 
     # --- Prepare BDB lookup (application → granted patent mapping) ---
-    patent_map = pd.read_csv(PMAP, dtype=str)
+    patent_map = pd.read_csv(ARGS.patent_mapping, dtype=str)
     app_to_granted = {}
     for row in patent_map.itertuples():
         app_to_granted.setdefault(str(row.application_number), set()).add(str(row.patent_number))
@@ -343,7 +359,7 @@ def compute_fidelity(dfh, dfb):
             gold_val = gold_row['value_numeric']
             gold_metric = gold_row['metric_upper']
             has_any_value = pd.notna(gold_val) and gold_metric and gold_metric != 'NAN'
-            has_value = has_any_value and (not VALUE_EQ_ONLY or is_exact(gold_row.get('value_reported')))
+            has_value = has_any_value and (not ARGS.eq_only or is_exact(gold_row.get('value_reported')))
 
             # Accumulate gold sets for precision scoring
             if gold_conns:
@@ -399,7 +415,7 @@ def compute_fidelity(dfh, dfb):
         # --- Precision (value): iterate system rows, check if found in gold ---
         # In eq-mode, restrict precision denominator to '=' values (symmetric with exact-only gold)
         precision_value_counts = {'harvest': dict(total=0, hit=0), 'bdb': dict(total=0, hit=0)}
-        if VALUE_EQ_ONLY:
+        if ARGS.eq_only:
             prec_sources = [('harvest', harv_value_eq_index), ('bdb', bdb_value_eq_index)]
         else:
             prec_sources = [('harvest', harv_value_index), ('bdb', bdb_value_index)]
@@ -441,8 +457,8 @@ def compute_fidelity(dfh, dfb):
         ))
 
     per_patent = pd.DataFrame(patent_records)
-    per_patent.to_csv(PERPATENT_OUT, index=False)
-    msg = f'  scored {len(per_patent)} patents -> {PERPATENT_OUT}'
+    per_patent.to_csv(ARGS.per_patent_out, index=False)
+    msg = f'  scored {len(per_patent)} patents -> {ARGS.per_patent_out}'
     if skipped_absent:
         msg += f'  (skipped {len(skipped_absent)} absent from HARVEST: {", ".join(skipped_absent)})'
     print(msg)
@@ -477,12 +493,22 @@ def property_cache(unique_smiles):
     return dict(zip(have['smiles'], have['mw'])), dict(zip(have['smiles'], have['sa']))
 
 
+def _sample(arr, n, seed=42):
+    if n <= 0 or len(arr) <= n:
+        return arr
+    rng = np.random.RandomState(seed)
+    return list(rng.choice(arr, size=n, replace=False))
+
+
 def property_series(dfh, dfb):
     h = dfh['clean_smiles'].dropna().unique().tolist()
     b = dfb.loc[dfb['is_us_patent'], 'smiles'].dropna().unique().tolist()
-    mw, sa = property_cache(list(set(h) | set(b)))
+    b_plot = _sample(b, ARGS.bdb_sample)
+    if len(b_plot) < len(b):
+        print(f'  BDB property KDE: sampled {len(b_plot):,} / {len(b):,} unique SMILES')
+    mw, sa = property_cache(list(set(h) | set(b_plot)))
     ser = lambda smis, d: pd.Series([d.get(s) for s in smis]).dropna()
-    return ser(h, mw), ser(b, mw), ser(h, sa), ser(b, sa)
+    return ser(h, mw), ser(b_plot, mw), ser(h, sa), ser(b_plot, sa)
 
 
 # ----------------------------------------------------------------------------- affinity (b)
@@ -498,7 +524,11 @@ def affinity(dfh, dfb):
     for at in ['IC50', 'Ki', 'Kd', 'EC50']:
         v = pd.to_numeric(b[b['activity_type'] == at]['activity_value'], errors='coerce').dropna()
         bv.append(v[(v >= 1e-6) & (v <= 1e8)])
-    pa_b = -np.log10(pd.concat(bv) * 1e-9)
+    all_b = pd.concat(bv)
+    n = ARGS.bdb_sample * 3 if ARGS.bdb_sample > 0 else 0
+    if n and len(all_b) > n:
+        all_b = all_b.sample(n=n, random_state=42)
+    pa_b = -np.log10(all_b * 1e-9)
     return pa_h, pa_b
 
 
@@ -526,15 +556,19 @@ def residuals(dfh, dfb):
         h[c] = h[c].map(norm)
     h['norm_activity'] = h[['Ki (nM)', 'IC50 (nM)', 'Kd (nM)', 'EC50 (nM)']].bfill(axis=1).iloc[:, 0]
     h['acc'] = h['Target accession'].fillna('').str.split(';').str[0]
-    ikmap = {}
-    if os.path.exists(IKCACHE):
-        hc = pd.read_parquet(IKCACHE)
-        ikmap = {s: (str(k).split('-')[0] if isinstance(k, str) and k else None)
-                 for s, k in zip(hc['clean_smiles'], hc['inchi_key_clean'])}
-    for s in h['clean_smiles'].dropna().unique():
-        if s not in ikmap:
-            ikmap[s] = _ik14(s)
-    h['ik'] = h['clean_smiles'].map(ikmap)
+    if 'clean_inchi_key' in h.columns:
+        h['ik'] = h['clean_inchi_key'].fillna('').str.split('-').str[0].replace('', None)
+    else:
+        ikmap = {}
+        ikcache = os.path.join(os.path.dirname(ARGS.harvest), 'harvest_inchikey_clean_cache.parquet')
+        if os.path.exists(ikcache):
+            hc = pd.read_parquet(ikcache)
+            ikmap = {s: (str(k).split('-')[0] if isinstance(k, str) and k else None)
+                     for s, k in zip(hc['clean_smiles'], hc['inchi_key_clean'])}
+        for s in h['clean_smiles'].dropna().unique():
+            if s not in ikmap:
+                ikmap[s] = _ik14(s)
+        h['ik'] = h['clean_smiles'].map(ikmap)
     h = h[(h['relation'] == '=')].dropna(subset=['acc', 'ik', 'norm_activity'])
     h = h[h['acc'] != '']
     hh = h.sort_values('norm_activity').drop_duplicates(['acc', 'ik'])[['acc', 'ik', 'norm_activity']]
@@ -672,10 +706,10 @@ def make_fig_quality(dfh, dfb, ho, rest):
                frameon=True, framealpha=0.9, edgecolor='0.8')
     titled(axF, '(f)', 'Fidelity vs manual reference')
 
-    fig.savefig(f'{FIGS}/fig_quality.png', dpi=400, bbox_inches='tight')
-    fig.savefig(f'{FIGS}/fig_quality.pdf', bbox_inches='tight')
+    fig.savefig(f'{ARGS.output}/fig_quality.png', dpi=400, bbox_inches='tight')
+    fig.savefig(f'{ARGS.output}/fig_quality.pdf', bbox_inches='tight')
     plt.close(fig)
-    print('wrote', f'{FIGS}/fig_quality.png')
+    print('wrote', f'{ARGS.output}/fig_quality.png')
     print(f'  (f) recall  : {[round(v,3) for v in rm]}   precision: {[round(v,3) for v in pm]}')
     print(f'  residuals n : patents={len(res_pat):,}  articles={len(res_art):,}')
 
@@ -718,12 +752,86 @@ def make_fig_fidelity_supp(ho, rest, ho_full):
         ax.set_title(lett, loc='left', fontweight='bold', fontsize=18.5)
     ax1.legend(loc='upper left', ncol=1, fontsize=13, frameon=True, framealpha=0.95, edgecolor='0.8')
     plt.tight_layout(rect=(0, 0, 1, 0.96))
-    fig.savefig(f'{FIGS}/fig_fidelity_supp.png', dpi=600, bbox_inches='tight')
-    fig.savefig(f'{FIGS}/fig_fidelity_supp.pdf', bbox_inches='tight')
+    fig.savefig(f'{ARGS.output}/fig_fidelity_supp.png', dpi=600, bbox_inches='tight')
+    fig.savefig(f'{ARGS.output}/fig_fidelity_supp.pdf', bbox_inches='tight')
     plt.close(fig)
-    print('wrote', f'{FIGS}/fig_fidelity_supp.png')
+    print('wrote', f'{ARGS.output}/fig_fidelity_supp.png')
     print(f'  (a) recall {[round(v,3) for v in rmn]}  prec {[round(v,3) for v in pmn]}')
     print(f'  (b) buckets n {ns}  recall {[round(v,3) for v in rm3]}  prec {[round(v,3) for v in pm3]}')
+
+
+def make_fig_quality_no_strata(dfh, dfb, per):
+    """6-panel quality figure when reference lacks in_bindingdb stratification."""
+    import seaborn as sns
+    mw_h, mw_b, sa_h, sa_b = property_series(dfh, dfb)
+    pa_h, pa_b = affinity(dfh, dfb)
+    res_pat, res_art = residuals(dfh, dfb)
+
+    METS = [('Compound', 'harvest_recall_compound', 'harvest_precision_compound'),
+            ('Target', 'harvest_recall_target', 'harvest_precision_target'),
+            ('Compound\n+ target', 'harvest_recall_pair', 'harvest_precision_pair'),
+            ('Compound\n+ target\n+ value', 'harvest_recall_value', 'harvest_precision_value')]
+    rm, re_, pm, pe = [], [[], []], [], [[], []]
+    for _, rc, pc in METS:
+        r = sboot(per[rc].tolist()); rm.append(r[0]); re_[0].append(r[1]); re_[1].append(r[2])
+        p = sboot(per[pc].tolist()); pm.append(p[0]); pe[0].append(p[1]); pe[1].append(p[2])
+    labels = [m[0] for m in METS]
+
+    fig = plt.figure(figsize=(16, 9.5))
+    gs = gridspec.GridSpec(2, 3, figure=fig, hspace=0.42, wspace=0.28)
+    axA = fig.add_subplot(gs[0, 0]); axB = fig.add_subplot(gs[0, 1]); axC = fig.add_subplot(gs[0, 2])
+    TS, LS, TK = 15, 14, 12
+
+    def titled(ax, letter, title):
+        ax.set_title(title, fontsize=TS, fontweight='bold')
+        ax.text(-0.13, 1.06, letter, transform=ax.transAxes, fontsize=18, fontweight='bold', va='bottom')
+        ax.tick_params(labelsize=TK)
+
+    sns.kdeplot(mw_h[mw_h <= 1500], color=MW_H, bw_adjust=0.8, cut=0, clip=(0, 1500), label='HARVEST', ax=axA)
+    sns.kdeplot(mw_b[mw_b <= 1500], color=MW_B, bw_adjust=0.8, cut=0, clip=(0, 1500), ls='--', label='BDB', ax=axA)
+    axA.set_xlim(0, 1500); axA.set_xlabel('Molecular weight (Da)', fontsize=LS); axA.set_ylabel('Density', fontsize=LS)
+    axA.legend(loc='upper right', fontsize=13); titled(axA, '(a)', 'Molecular weight')
+
+    bins = np.linspace(1, 15, 91)
+    axB.hist(pa_b, bins=bins, density=True, alpha=0.6, color=AF_B, edgecolor='none', label='BDB')
+    axB.hist(pa_h, bins=bins, density=True, alpha=0.6, color=AF_H, edgecolor='none', label='HARVEST')
+    axB.set_xlabel(r'$-\log_{10}$(IC$_{50}$, K$_i$, K$_d$, EC$_{50}$) [M]', fontsize=LS)
+    axB.set_ylabel('Density', fontsize=LS); axB.legend(loc='upper right', fontsize=13)
+    titled(axB, '(b)', 'Affinity')
+
+    sns.kdeplot(sa_h, color=MW_H, label='HARVEST', ax=axC)
+    sns.kdeplot(sa_b, color=MW_B, ls='--', label='BDB', ax=axC)
+    axC.set_xlim(0, 10); axC.set_xlabel('Synthetic accessibility', fontsize=LS); axC.set_ylabel('Density', fontsize=LS)
+    axC.legend(loc='upper right', fontsize=13); titled(axC, '(c)', 'Synthetic accessibility')
+
+    rbins = np.linspace(-4, 4, 160)
+    tails = []
+    for res in (res_pat, res_art):
+        cnt, edg = np.histogram(res, bins=rbins); pct = cnt * 100 / len(res)
+        cen = 0.5 * (edg[:-1] + edg[1:]); tails.append(pct[np.abs(cen) > 0.5].max())
+    top_ylim = (max(tails) * 3, 100); bot_ylim = (0, max(tails) * 2.5)
+    broken_hist(fig, gs[1, 0], res_pat, 'Value agreement (BDB patents)', '(d)', top_ylim, bot_ylim, rbins, True)
+    broken_hist(fig, gs[1, 1], res_art, 'Value agreement (BDB articles)', '(e)', top_ylim, bot_ylim, rbins, False)
+
+    axF = fig.add_subplot(gs[1, 2])
+    x = np.arange(len(labels)); w = 0.38
+    for j, (lab, m, e, cc) in enumerate([('Recall', rm, re_, C_R), ('Precision', pm, pe, C_P)]):
+        off = (j - 0.5) * w
+        axF.bar(x + off, m, w, label=lab, color=cc, yerr=e, capsize=3, error_kw=dict(lw=1.1, alpha=.7))
+        for xi, mi, hi in zip(x, m, e[1]):
+            axF.text(xi + off, mi + hi + 0.02, f'{mi:.2f}', ha='center', fontsize=11)
+    axF.set_xticks(x); axF.set_xticklabels(labels, fontsize=12); axF.set_ylim(0, 1.18)
+    axF.set_ylabel('Agreement with manual\nreference (per-patent, 95% CI)', fontsize=LS)
+    axF.legend(loc='upper center', bbox_to_anchor=(0.5, 1.0), ncol=2, fontsize=12,
+               frameon=True, framealpha=0.9, edgecolor='0.8')
+    titled(axF, '(f)', 'Fidelity vs manual reference')
+
+    fig.savefig(f'{ARGS.output}/fig_quality.png', dpi=400, bbox_inches='tight')
+    fig.savefig(f'{ARGS.output}/fig_quality.pdf', bbox_inches='tight')
+    plt.close(fig)
+    print('wrote', f'{ARGS.output}/fig_quality.png')
+    print(f'  (f) recall  : {[round(v,3) for v in rm]}   precision: {[round(v,3) for v in pm]}')
+    print(f'  residuals n : patents={len(res_pat):,}  articles={len(res_art):,}')
 
 
 def make_fig_fidelity_only(per):
@@ -751,22 +859,26 @@ def make_fig_fidelity_only(per):
     ax.legend(loc='upper center', bbox_to_anchor=(0.5, 1.0), ncol=2, fontsize=12,
               frameon=True, framealpha=0.9, edgecolor='0.8')
     fig.tight_layout()
-    fig.savefig(f'{FIGS}/fig_fidelity.png', dpi=400, bbox_inches='tight')
-    fig.savefig(f'{FIGS}/fig_fidelity.pdf', bbox_inches='tight')
+    fig.savefig(f'{ARGS.output}/fig_fidelity.png', dpi=400, bbox_inches='tight')
+    fig.savefig(f'{ARGS.output}/fig_fidelity.pdf', bbox_inches='tight')
     plt.close(fig)
-    print('wrote', f'{FIGS}/fig_fidelity.png')
+    print('wrote', f'{ARGS.output}/fig_fidelity.png')
     print(f'  recall  : {[round(v,3) for v in rm]}   precision: {[round(v,3) for v in pm]}')
 
 
 def main():
+    global ARGS
+    ARGS = parse_args()
+    os.makedirs(ARGS.output, exist_ok=True)
     set_style()
-    has_bdb = os.path.exists(BDB)
+    has_bdb = os.path.exists(ARGS.bdb)
     print('loading HARVEST', '+ BindingDB' if has_bdb else '(no BDB)', '...')
     dfh, dfb = load_all()
     dfb_for_scoring = dfb if dfb is not None else pd.DataFrame()
     print('scoring fidelity vs the manual reference ...'); per = compute_fidelity(dfh, dfb_for_scoring)
 
-    if has_bdb:
+    has_bdb_strata = has_bdb and 'in_bindingdb' in per.columns and per['in_bindingdb'].isin(['yes', 'no']).any()
+    if has_bdb and has_bdb_strata:
         ho = per[per['in_bindingdb'] == 'no']
         rest = per[per['in_bindingdb'] == 'yes']
         emp = pd.DataFrame({'patent': EMPTIES, 'harvest_recall_pair': np.nan,
@@ -775,6 +887,8 @@ def main():
                              emp], ignore_index=True)
         make_fig_quality(dfh, dfb, ho, rest)
         make_fig_fidelity_supp(ho, rest, ho_full)
+    elif has_bdb:
+        make_fig_quality_no_strata(dfh, dfb, per)
     else:
         make_fig_fidelity_only(per)
 

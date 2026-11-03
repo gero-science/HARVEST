@@ -224,11 +224,11 @@ def main():
         description="Plot HARVEST vs BindingDB comparison statistics")
     parser.add_argument(
         "--harvest",
-        required=True,
-        help="Path to HARVEST parquet file")
+        default="data/HARVEST_202608.parquet",
+        help="Path to HARVEST parquet file (default: data/HARVEST_202608.parquet)")
     parser.add_argument(
         "--bdb",
-        default="full_bdb_chembl_fix.parquet",
+        default="data/full_bdb_chembl_fix.parquet",
         help="Path to BDB parquet file")
     parser.add_argument(
         "--patent-mapping",

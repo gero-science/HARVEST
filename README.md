@@ -109,13 +109,12 @@ To reproduce quality metrics after the run, score extraction fidelity against
 the curated reference:
 
 ```bash
-HARVEST_PARQUET=results/benchmark/main_res_clean.parquet \
-  python manuscript/plot_fidelity.py
+python manuscript/plot_fidelity.py
 ```
 
 This scores per-patent recall and precision for compound, target,
 compound+target, and compound+target+value against the curated reference
-and writes `manuscript/figs/fig_fidelity.png`. Expected publication numbers
+and writes `manuscript/figs/fig_quality.png`. Expected publication numbers
 from panel (f): compound recall 0.82, target 0.93, compound+target 0.76,
 compound+target+value 0.71. Supply `$HARVEST_BDB_PARQUET` to also produce
 the full 6-panel quality figure (panels a–e need BindingDB data) — see
@@ -148,6 +147,10 @@ Git LFS) is a curated BindingDB+ChEMBL reference table used for quality
 comparisons (manuscript figures), cross-validation, and novelty annotation.
 It is pulled automatically with `git lfs pull` alongside the benchmark
 patents.
+
+**HARVEST dataset** — `data/HARVEST_202608.parquet` (~1.8 GB, Git LFS)
+contains the full HARVEST extraction (~3 M PLI records). Manuscript scripts
+default to this file for `--harvest`; it is pulled with `git lfs pull`.
 
 ## Getting patents from USPTO
 
@@ -382,26 +385,26 @@ chosen subset.
 from the build outputs:
 
 ```bash
-python manuscript/plot_harvest_stats.py --harvest <build.parquet> --bdb <bdb.parquet> --output fig.png
-python manuscript/plot_fidelity.py
+python manuscript/plot_harvest_stats.py [--harvest <harvest.parquet>] [--bdb <bdb.parquet>] --output fig.png
+python manuscript/plot_fidelity.py [--harvest <harvest.parquet>] [--bdb <bdb.parquet>] [--eq-only]
 python manuscript/plot_split_stats.py --data-dir <split_dir> --output fig.png
-python manuscript/cross_validation.py --harvest <build.parquet> --bdb <bdb.parquet> --mode cdx
+python manuscript/cross_validation.py [--harvest <harvest.parquet>] --bdb <bdb.parquet> [--patent-mapping <map.csv>]
 ```
 
 `plot_fidelity.py` produces the quality and fidelity figures (paper Figure 3):
 distribution comparisons (molecular weight, affinity, synthetic accessibility)
 against BindingDB, activity-value residuals, and extraction fidelity scored
-against `curated_data/manual_reference.csv`. By default it looks for
-`results/main_res_clean.parquet` (HARVEST) and
-`data/full_bdb_chembl_fix.parquet` (BindingDB); override with
-`$HARVEST_PARQUET` / `$HARVEST_BDB_PARQUET`, or set `$HARVEST_DATA_DIR` to a
-directory holding both.
+against `curated_data/manual_reference.csv`. `--harvest` defaults to
+`data/HARVEST_202608.parquet`; `--bdb` defaults to
+`data/full_bdb_chembl_fix.parquet` (if absent, only the fidelity panel is
+produced). Pass `--eq-only` to restrict the value criterion to exact `=`
+reference rows.
 
 `cross_validation.py` compares HARVEST against BindingDB on shared US patents,
 matching by InChI Key connectivity and UniProt accessions, and prints both a
-plain-text report and a LaTeX table (paper Table I). `--mapping` defaults to
-`curated_data/patent_mapping.csv`; pass `--key full` to match on the complete
-InChI Key instead of the 14-character connectivity block.
+plain-text report and a LaTeX table (paper Table I). `--patent-mapping`
+defaults to `curated_data/patent_mapping.csv`; pass `--key full` to match on
+the complete InChI Key instead of the 14-character connectivity block.
 
 Each script takes `--help`; all input paths are arguments, so the data may live
 anywhere.
