@@ -77,6 +77,7 @@ _CLIFF_XTHR            = 2.2        # Boltz-2 "high" cliff-score threshold
 # 2.0 == a 100-fold potency swing. Overridable via --cliff-log-diff (main()
 # rebinds this constant so the signature/cache reflect the chosen value).
 _CLIFF_LOG_DIFF_THRESHOLD = 2.0
+_CLIFF_PAIR_MIN_TANIMOTO = 0.75  # pairwise similarity threshold for cliff pairs
 _HARVEST_ASSAY_KEY     = ("patent_number", "assay_id", "activity_type")
 # Post-refactor: the BindingDB slice now uses `BindingDB Entry DOI` (populated
 # for 99.8% of source='bindingdb' rows, ~57 rows per DOI on average) as the
@@ -910,22 +911,38 @@ def _curate_assays_for_cliffs(df: pd.DataFrame, key_cols) -> pd.DataFrame:
               & at["cliff_score_iqr"].notna())
     print(f"    final passing assays: {int(passed.sum()):,}")
 
-    # Cliff-pair counting: within each passing assay, sort unique molecules
-    # by y, split at the median, and pair i-th highest with i-th lowest. No
-    # ligand is used twice. Count pairs whose |Δy| clears the threshold
-    # (default 2 log10-units = 100-fold potency swing).
+    # Cliff-pair counting: within each passing assay, count all unique
+    # pairs of molecules with pairwise Tanimoto >= _CLIFF_PAIR_MIN_TANIMOTO
+    # and |Δy| >= _CLIFF_LOG_DIFF_THRESHOLD.  Molecules may appear in
+    # multiple pairs.
+    from rdkit import Chem, DataStructs
+    from rdkit.Chem import rdFingerprintGenerator
+    _fp_gen = rdFingerprintGenerator.GetMorganGenerator(
+        radius=_CLIFF_FP_RADIUS, fpSize=_CLIFF_FP_NBITS)
     cliff_pairs = {}
     passing_keys = set(at.index[passed])
-    y_by_assay = per_mol[per_mol["assay_key"].isin(passing_keys)] \
-        .groupby("assay_key")["y_mean"].apply(lambda s: np.sort(s.to_numpy()))
-    for k, ys in y_by_assay.items():
-        half = len(ys) // 2
-        if half == 0:
-            cliff_pairs[k] = 0
-            continue
-        low  = ys[:half]
-        high = ys[-half:][::-1]        # descending
-        cliff_pairs[k] = int(np.sum((high - low) >= _CLIFF_LOG_DIFF_THRESHOLD))
+    mol_by_assay = per_mol[per_mol["assay_key"].isin(passing_keys)] \
+        .groupby("assay_key")
+    for k, grp_df in mol_by_assay:
+        ys = grp_df["y_mean"].to_numpy()
+        smis = grp_df["smiles"].tolist()
+        fps = []
+        for smi in smis:
+            m = Chem.MolFromSmiles(smi) if smi else None
+            fps.append(_fp_gen.GetFingerprint(m) if m is not None else None)
+        count = 0
+        for i in range(len(ys)):
+            if fps[i] is None:
+                continue
+            for j in range(i + 1, len(ys)):
+                if fps[j] is None:
+                    continue
+                if abs(ys[i] - ys[j]) < _CLIFF_LOG_DIFF_THRESHOLD:
+                    continue
+                tc = DataStructs.TanimotoSimilarity(fps[i], fps[j])
+                if tc >= _CLIFF_PAIR_MIN_TANIMOTO:
+                    count += 1
+        cliff_pairs[k] = count
     at["n_cliff_pairs"] = pd.Series(cliff_pairs)
 
     out = at.loc[passed, ["cliff_score_iqr", "n_points"]].copy()
@@ -935,7 +952,7 @@ def _curate_assays_for_cliffs(df: pd.DataFrame, key_cols) -> pd.DataFrame:
 
 
 def _cliff_signature(bdb_path: Path, harvest_path: Path) -> str:
-    parts = ["v7-cliff-pair-threshold"]  # bump when the curation semantics change
+    parts = ["v9-pairwise-tc-reuse"]  # bump when the curation semantics change
     for p in (bdb_path, harvest_path):
         p = Path(p)
         parts.append(f"{p.name}:{p.stat().st_size}:{int(p.stat().st_mtime)}")
@@ -1070,7 +1087,7 @@ def plot_activity_cliffs(ax, cliffs: dict,
                   f"(|Δlog$_{{10}}$| ≥ {_CLIFF_LOG_DIFF_THRESHOLD:g}",
                   fontsize=fontsize)
     ax.set_ylim(0, y_max * 1.15 if y_max else 1)
-    ax.set_title("Hit-to-lead activity cliffs",
+    ax.set_title("Activity-cliff pairs",
                  fontsize=title_fontsize, fontweight="bold")
     _add_panel_label(ax, "(f)", title_fontsize=title_fontsize)
     ax.spines[["top", "right"]].set_visible(False)
