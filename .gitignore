@@ -173,8 +173,15 @@ cython_debug/
 # PyPI configuration file
 .pypirc
 results/
-data/
+data/*
 !data/benchmark/
+!data/HARVEST_202608.parquet
+!data/full_bdb_chembl_fix.parquet
+data/benchmark/patents/
+data/benchmark/reference_patents/
+data/benchmark/v1/
+data/benchmark/v1_matched/
+data/benchmark/.ipynb_checkpoints/
 
 
 
