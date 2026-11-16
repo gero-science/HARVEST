@@ -630,13 +630,40 @@ def wboot(hv, rv, N=5000):
     return m, m - np.percentile(e, 2.5), np.percentile(e, 97.5) - m
 
 
-def grouped(ax, x, series, w=0.30, lab_fs=13.5):
+_jrng = np.random.RandomState(7)
+PT_KW = dict(color='0.15', alpha=0.45, linewidths=0, zorder=3)
+
+
+def overlay_points(ax, xc, groups, w, s=9):
+    """Overlay individual per-patent values as jittered dots on a bar centred at xc.
+
+    groups: list of (values, marker) — one marker per stratum so strata are keyed in-image.
+    """
+    for vals, marker in groups:
+        v = np.array([x for x in vals if x == x], dtype=float)
+        if len(v):
+            jit = _jrng.uniform(-w * 0.32, w * 0.32, len(v))
+            ax.scatter(xc + jit, v, s=s, marker=marker, **PT_KW)
+
+
+def bar_value_labels(ax, xs, means, fs):
+    """Print bar means inside the bar foot so they do not collide with the dots."""
+    for xi, m in zip(xs, means):
+        if m == m:
+            ax.text(xi, 0.03, f'{m:.2f}', ha='center', va='bottom', fontsize=fs,
+                    color='white', fontweight='bold', zorder=4)
+
+
+def grouped(ax, x, series, w=0.30, lab_fs=13.5, points=None):
+    """points: optional list (per series) of list (per x) of [(values, marker), ...]."""
     for j, (lab, means, errs, cc) in enumerate(series):
         off = (j - (len(series) - 1) / 2) * w
-        ax.bar(x + off, means, w, label=lab, color=cc, yerr=errs, capsize=3, error_kw=dict(lw=1.1, alpha=.7))
-        for xi, m, hi in zip(x, means, errs[1]):
-            if m == m:
-                ax.text(xi + off, m + hi + 0.02, f'{m:.2f}', ha='center', fontsize=lab_fs)
+        ax.bar(x + off, means, w, label=lab, color=cc, alpha=0.75, yerr=errs, capsize=3,
+               error_kw=dict(lw=1.3, zorder=5), zorder=2)
+        if points is not None:
+            for xi, grp in zip(x, points[j]):
+                overlay_points(ax, xi + off, grp, w)
+        bar_value_labels(ax, x + off, means, lab_fs * 0.8)
 
 
 # ----------------------------------------------------------------------------- fig_quality
@@ -695,16 +722,37 @@ def make_fig_quality(dfh, dfb, ho, rest):
 
     axF = fig.add_subplot(gs[1, 2])
     x = np.arange(len(labels)); w = 0.38
-    for j, (lab, m, e, cc) in enumerate([('Recall', rm, re_, C_R), ('Precision', pm, pe, C_P)]):
+    # per-patent points: circles = BindingDB-absent stratum, triangles = shared stratum
+    pts_r = [[(ho[rc], 'o'), (rest[rc], '^')] for _, rc, _ in METS]
+    pts_p = [[(ho[pc].tolist() + [0.0] * len(EMPTIES), 'o'), (rest[pc], '^')] for _, _, pc in METS]
+    for j, (lab, m, e, cc, pts) in enumerate([('Recall', rm, re_, C_R, pts_r), ('Precision', pm, pe, C_P, pts_p)]):
         off = (j - 0.5) * w
-        axF.bar(x + off, m, w, label=lab, color=cc, yerr=e, capsize=3, error_kw=dict(lw=1.1, alpha=.7))
-        for xi, mi, hi in zip(x, m, e[1]):
-            axF.text(xi + off, mi + hi + 0.02, f'{mi:.2f}', ha='center', fontsize=11)
-    axF.set_xticks(x); axF.set_xticklabels(labels, fontsize=12); axF.set_ylim(0, 1.18)
-    axF.set_ylabel('Agreement with manual\nreference (per-patent, 95% CI)', fontsize=LS)
-    axF.legend(loc='upper center', bbox_to_anchor=(0.5, 1.0), ncol=2, fontsize=12,
-               frameon=True, framealpha=0.9, edgecolor='0.8')
+        axF.bar(x + off, m, w, label=lab, color=cc, alpha=0.75, yerr=e, capsize=3,
+                error_kw=dict(lw=1.3, zorder=5), zorder=2)
+        for xi, grp in zip(x, pts):
+            overlay_points(axF, xi + off, grp, w, s=7)
+        bar_value_labels(axF, x + off, m, 9.5)
+    axF.set_xticks(x); axF.set_xticklabels(labels, fontsize=12); axF.set_ylim(0, 1.30)
+    axF.set_yticks([0, 0.2, 0.4, 0.6, 0.8, 1.0])
+    axF.set_ylabel('Agreement with manual reference\n(per patent; weighted mean, 95% CI)', fontsize=LS - 1)
+    from matplotlib.lines import Line2D
+    h_bar, l_bar = axF.get_legend_handles_labels()
+    h_pts = [Line2D([], [], ls='', marker='o', ms=4, color='0.15', alpha=0.6),
+             Line2D([], [], ls='', marker='^', ms=4, color='0.15', alpha=0.6)]
+    axF.legend(h_bar + h_pts, l_bar + ['Patent (absent from BDB)', 'Patent (shared with BDB)'],
+               loc='upper center', bbox_to_anchor=(0.5, 1.02), ncol=2, fontsize=10,
+               frameon=True, framealpha=0.95, edgecolor='0.8', columnspacing=0.8, handletextpad=0.3)
     titled(axF, '(f)', 'Fidelity vs manual reference')
+    n_r = {lab.replace('\n', ' '): (int(ho[rc].notna().sum()), int(rest[rc].notna().sum())) for lab, rc, _ in METS}
+    n_p = {lab.replace('\n', ' '): (int(ho[pc].notna().sum()) + len(EMPTIES), int(rest[pc].notna().sum())) for lab, _, pc in METS}
+    print(f'  (f) n recall (absent, shared): {n_r}')
+    print(f'  (f) n precision (absent+empties, shared): {n_p}')
+    pd.DataFrame({'criterion': [l.replace('\n', ' ') for l in labels],
+                  'recall_weighted_mean': rm, 'recall_ci_low': np.array(rm) - np.array(re_[0]),
+                  'recall_ci_high': np.array(rm) + np.array(re_[1]),
+                  'precision_weighted_mean': pm, 'precision_ci_low': np.array(pm) - np.array(pe[0]),
+                  'precision_ci_high': np.array(pm) + np.array(pe[1])}
+                 ).to_csv(f'{ARGS.output}/fig_quality_f_summary.csv', index=False)
 
     fig.savefig(f'{ARGS.output}/fig_quality.png', dpi=400, bbox_inches='tight')
     fig.savefig(f'{ARGS.output}/fig_quality.pdf', bbox_inches='tight')
@@ -725,7 +773,9 @@ def make_fig_fidelity_supp(ho, rest, ho_full):
     xb = np.arange(3)
     rmn = [g[1][0] for g in grp]; rer = [[g[1][1] for g in grp], [g[1][2] for g in grp]]
     pmn = [g[2][0] for g in grp]; per = [[g[2][1] for g in grp], [g[2][2] for g in grp]]
-    grouped(ax1, xb, [('Recall', rmn, rer, C_R), ('Precision', pmn, per, C_P)])
+    pts1_r = [[(ho['harvest_recall_pair'], 'o')], [(rest['harvest_recall_pair'], '^')], [(rest['bdb_recall_pair'], '^')]]
+    pts1_p = [[(he, 'o')], [(rest['harvest_precision_pair'], '^')], [(rest['bdb_precision_pair'], '^')]]
+    grouped(ax1, xb, [('Recall', rmn, rer, C_R), ('Precision', pmn, per, C_P)], points=[pts1_r, pts1_p])
     ax1.set_xticks(xb); ax1.set_xticklabels([g[0] for g in grp], fontsize=13.5)
     ax1.set_ylim(0, 1.12); ax1.set_ylabel('Compound + target (mean, 95% CI)', fontsize=16)
     ax1.set_title('Inside vs. outside BDB', fontsize=15.5, fontweight='bold')
@@ -741,7 +791,9 @@ def make_fig_fidelity_supp(ho, rest, ho_full):
         r = sboot(s['harvest_recall_pair'].tolist()); p = sboot(s['harvest_precision_pair'].tolist())
         rm3.append(r[0]); re3[0].append(r[1]); re3[1].append(r[2]); pm3.append(p[0]); pe3[0].append(p[1]); pe3[1].append(p[2])
     xc = np.arange(3)
-    grouped(ax2, xc, [('Recall', rm3, re3, C_R), ('Precision', pm3, pe3, C_P)])
+    pts2_r = [[(allp[allp.bk == b]['harvest_recall_pair'], 'o')] for b in BK]
+    pts2_p = [[(allp[allp.bk == b]['harvest_precision_pair'], 'o')] for b in BK]
+    grouped(ax2, xc, [('Recall', rm3, re3, C_R), ('Precision', pm3, pe3, C_P)], points=[pts2_r, pts2_p])
     ax2.set_xticks(xc); ax2.set_xticklabels([f'{DISP[b]}\n$n$={n}' for b, n in zip(BK, ns)], fontsize=14)
     ax2.set_ylim(0, 1.12); ax2.set_ylabel('Compound + target (mean, 95% CI)', fontsize=16)
     ax2.set_xlabel('Reference datapoints per patent', fontsize=15)
@@ -750,7 +802,10 @@ def make_fig_fidelity_supp(ho, rest, ho_full):
 
     for ax, lett in zip((ax1, ax2), ['(a)', '(b)']):
         ax.set_title(lett, loc='left', fontweight='bold', fontsize=18.5)
-    ax1.legend(loc='upper left', ncol=1, fontsize=13, frameon=True, framealpha=0.95, edgecolor='0.8')
+    ax1.set_ylim(0, 1.22); ax2.set_ylim(0, 1.22)
+    for ax in (ax1, ax2):
+        ax.set_yticks([0, 0.2, 0.4, 0.6, 0.8, 1.0])
+    ax1.legend(loc='upper center', ncol=2, fontsize=13, frameon=True, framealpha=0.95, edgecolor='0.8')
     plt.tight_layout(rect=(0, 0, 1, 0.96))
     fig.savefig(f'{ARGS.output}/fig_fidelity_supp.png', dpi=600, bbox_inches='tight')
     fig.savefig(f'{ARGS.output}/fig_fidelity_supp.pdf', bbox_inches='tight')
