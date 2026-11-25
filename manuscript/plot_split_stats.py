@@ -1084,7 +1084,7 @@ def plot_activity_cliffs(ax, cliffs: dict,
     ax.set_xticks(x)
     ax.set_xticklabels(labels, fontsize=fontsize, rotation=10)
     ax.set_ylabel(f"Activity-cliff pairs "
-                  f"(|Δlog$_{{10}}$| ≥ {_CLIFF_LOG_DIFF_THRESHOLD:g}",
+                  f"(|Δlog$_{{10}}$| ≥ {_CLIFF_LOG_DIFF_THRESHOLD:g})",
                   fontsize=fontsize)
     ax.set_ylim(0, y_max * 1.15 if y_max else 1)
     ax.set_title("Activity-cliff pairs",
