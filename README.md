@@ -83,9 +83,10 @@ Key variables:
 Patent corpora and protein reference data are NOT part of this repository —
 you either bring your own or use the small benchmark included via Git LFS.
 
-**Quick start with the benchmark dataset** — 109 patent ZIPs drawn from the
-reference set in `curated_data/manual_reference.csv`, stored in
-`data/benchmark/reference_patents.zip`. Pull it once after cloning:
+**Quick start with the benchmark dataset** — 109 patent ZIPs, stored in
+`data/benchmark/reference_patents.zip`. They include all 105 patents of the
+manual reference set (`curated_data/manual_reference.csv`) that contain
+protein–ligand data. Pull it once after cloning:
 
 ```bash
 git lfs install   # first time only
@@ -104,20 +105,22 @@ python pipeline.py --input-path data/benchmark/patents --output-dir results/benc
 > **Expect ~20 min and ~$17 in LLM costs** for the full 109-patent benchmark
 > (via OpenRouter; costs may vary with provider markup).
 
-The benchmark patents are the same 109 used for Figure 3(f) in the paper.
-To reproduce quality metrics after the run, score extraction fidelity against
-the curated reference:
+To score the run against the manual reference (the method behind Fig. 3f in
+the paper), point the fidelity script at the run's final output:
 
 ```bash
-python manuscript/plot_fidelity.py
+python manuscript/plot_fidelity.py --harvest results/benchmark/main_res_clean.parquet
 ```
 
 This scores per-patent recall and precision for compound, target,
-compound+target, and compound+target+value against the curated reference
-and writes `manuscript/figs/fig_quality.png`. Expected publication numbers
-from panel (f): compound recall 0.82, target 0.93, compound+target 0.76,
-compound+target+value 0.71. Supply `$HARVEST_BDB_PARQUET` to also produce
-the full 6-panel quality figure (panels a–e need BindingDB data) — see
+compound + target, and compound + target + value, and writes
+`manuscript/figs/fig_quality.png`. For the released HARVEST dataset (the
+default `--harvest`), the paper reports these weighted means
+(recall / precision): compound 0.74 / 0.87, target 0.94 / 0.89,
+compound + target 0.69 / 0.84, compound + target + value 0.65 / 0.80.
+A fresh run gives slightly different numbers, because LLM output is not
+deterministic. Panels a–e need the BindingDB file
+(`data/full_bdb_chembl_fix.parquet`, the default `--bdb`); see
 [Step 7](#step-7--manuscript-figures-and-tables).
 
 **For larger or custom runs**, fetch your own patent data from USPTO with
@@ -381,33 +384,9 @@ chosen subset.
 
 ### Step 7 — Manuscript figures and tables
 
-`manuscript/` reproduces the paper's figures, summary tables, and cross-validation
-from the build outputs:
-
-```bash
-python manuscript/plot_harvest_stats.py [--harvest <harvest.parquet>] [--bdb <bdb.parquet>] --output fig.png
-python manuscript/plot_fidelity.py [--harvest <harvest.parquet>] [--bdb <bdb.parquet>] [--eq-only]
-python manuscript/plot_split_stats.py --data-dir <split_dir> --output fig.png
-python manuscript/cross_validation.py [--harvest <harvest.parquet>] --bdb <bdb.parquet> [--patent-mapping <map.csv>]
-```
-
-`plot_fidelity.py` produces the quality and fidelity figures (paper Figure 3):
-distribution comparisons (molecular weight, affinity, synthetic accessibility)
-against BindingDB, activity-value residuals, and extraction fidelity scored
-against `curated_data/manual_reference.csv`. `--harvest` defaults to
-`data/HARVEST_202608.parquet`; `--bdb` defaults to
-`data/full_bdb_chembl_fix.parquet` (if absent, only the fidelity panel is
-produced). Pass `--eq-only` to restrict the value criterion to exact `=`
-reference rows.
-
-`cross_validation.py` compares HARVEST against BindingDB on shared US patents,
-matching by InChI Key connectivity and UniProt accessions, and prints both a
-plain-text report and a LaTeX table (paper Table I). `--patent-mapping`
-defaults to `curated_data/patent_mapping.csv`; pass `--key full` to match on
-the complete InChI Key instead of the 14-character connectivity block.
-
-Each script takes `--help`; all input paths are arguments, so the data may live
-anywhere.
+[`manuscript/README.md`](manuscript/README.md) lists the command that produces
+each figure, table and Source Data file in the paper, and the input files they
+use.
 
 ## Whole run in one command
 

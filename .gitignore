@@ -177,6 +177,10 @@ data/*
 !data/benchmark/
 !data/HARVEST_202608.parquet
 !data/full_bdb_chembl_fix.parquet
+!data/agent5_ablation/
+data/agent5_ablation/*.zip
+data/agent5_ablation/agent5_ablation_source_data_20261126/
+data/agent5_ablation/Agent5_ablation_source_data.csv
 data/benchmark/patents/
 data/benchmark/reference_patents/
 data/benchmark/v1/
