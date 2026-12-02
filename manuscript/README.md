@@ -3,8 +3,8 @@
 This directory contains the scripts that produce every data figure, table and
 Source Data file in
 
-> *Automated extraction of bioactivity data from pharmaceutical patents with
-> HARVEST* (Nature Biotechnology, 2026).
+> *HARVEST unlocks dark bioactivity data from pharmaceutical patents using
+> agentic AI* (Nature Biotechnology, 2026).
 
 Run all commands from the repository root.
 
