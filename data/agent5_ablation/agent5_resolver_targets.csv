@@ -1,0 +1,1141 @@
+model,model_id,patent_number,protein_target_name,n_records,uniprot_ids
+gpt-5,openai/gpt-5,US20020037893A1,nicotinic acetyl choline receptors,18,
+gpt-5,openai/gpt-5,US20020183329A1,5-ht1a receptor,2,5HT1A_HUMAN
+gpt-5,openai/gpt-5,US20020183329A1,serotonin transporter,1,SC6A4_RAT
+gpt-5,openai/gpt-5,US20040092526A1,5-ht6 receptor,25,5HT6R_HUMAN
+gpt-5,openai/gpt-5,US20050277685A1,ppar delta,198,PPARD_HUMAN
+gpt-5,openai/gpt-5,US20050277685A1,ppar gamma,198,PPARG_HUMAN
+gpt-5,openai/gpt-5,US20050282811A1,histamine h3 receptors,20,HRH3_RAT
+gpt-5,openai/gpt-5,US20060063723A1,estrogen receptor alpha (erα),2,ESR1_HUMAN
+gpt-5,openai/gpt-5,US20060063723A1,estrogen receptor beta (erβ),2,ESR2_HUMAN
+gpt-5,openai/gpt-5,US20060135601A1,lxr alpha,2,NR1H3_HUMAN
+gpt-5,openai/gpt-5,US20060135601A1,lxr beta,2,NR1H2_HUMAN
+gpt-5,openai/gpt-5,US20060167035A1,ephb4,7,EPHB4_HUMAN
+gpt-5,openai/gpt-5,US20070037857A1,ghs-r 1a,114,GHSR_HUMAN
+gpt-5,openai/gpt-5,US20070037857A1,motilin receptor 1a (mtl-r1a),2,MTLR_HUMAN
+gpt-5,openai/gpt-5,US20070049587A1,coagulation factor xa,4,FA10_HUMAN
+gpt-5,openai/gpt-5,US20070161643A1,thrombin,1,THRB_HUMAN
+gpt-5,openai/gpt-5,US20070161646A1,ccr5,16,CCR5_HUMAN
+gpt-5,openai/gpt-5,US20070185191A1,prostaglandin ep2 receptor,3,PE2R2_HUMAN
+gpt-5,openai/gpt-5,US20070185191A1,prostaglandin ep4 receptor,10,PE2R4_HUMAN
+gpt-5,openai/gpt-5,US20080051416A1,p38,5,
+gpt-5,openai/gpt-5,US20080051416A1,p38α,31,MK14_HUMAN
+gpt-5,openai/gpt-5,US20080125424A1,calcium sensing receptor,113,CASR_HUMAN
+gpt-5,openai/gpt-5,US20080161371A1,δf508-cftr,26,CFTR_MOUSE
+gpt-5,openai/gpt-5,US20080242671A1,cathepsin k,63,CATK_HUMAN
+gpt-5,openai/gpt-5,US20080242671A1,cathepsin s,273,CATS_HUMAN
+gpt-5,openai/gpt-5,US20080306044A1,v1a receptor,68,V1AR_HUMAN
+gpt-5,openai/gpt-5,US20080306044A1,v2 receptor,65,V2R_HUMAN
+gpt-5,openai/gpt-5,US20090054452A1,hsp90,12,
+gpt-5,openai/gpt-5,US20090088569A1,dipeptidylpeptidase-iv (dpp-iv),6,DPP4_HUMAN
+gpt-5,openai/gpt-5,US20090170847A1,aurora kinase a,10,AURKA_HUMAN
+gpt-5,openai/gpt-5,US20090170847A1,c-jun n-terminal kinase-1 (jnk-1),6,MK08_HUMAN
+gpt-5,openai/gpt-5,US20090170847A1,cyclin-dependent kinase-2 (cdk-2),9,CDK2_HUMAN
+gpt-5,openai/gpt-5,US20090170847A1,extracellular signal-regulated kinase-1 (erk-1),3,MK03_HUMAN
+gpt-5,openai/gpt-5,US20090170847A1,glycogen synthase kinase-3 (gsk-3),12,GSK3B_HUMAN
+gpt-5,openai/gpt-5,US20090170847A1,kinase insert domain protein receptor (kdr),6,VGFR2_HUMAN
+gpt-5,openai/gpt-5,US20090170847A1,p38 mitogen activated protein kinase (mapk),3,MK14_HUMAN
+gpt-5,openai/gpt-5,US20090170847A1,pyruvate dehydrogenase kinase-1 (pdk-1),2,PDK1_HUMAN
+gpt-5,openai/gpt-5,US20090215822A1,mglur5,56,GRM5_RAT
+gpt-5,openai/gpt-5,US20090226379A1,m2 muscarinic receptor,2,ACM2_HUMAN
+gpt-5,openai/gpt-5,US20090226379A1,m3 muscarinic receptor,3,ACM3_HUMAN
+gpt-5,openai/gpt-5,US20090270611A1,histamine h4 receptor,177,HRH4_HUMAN
+gpt-5,openai/gpt-5,US20100016372A1,sglt1,27,SC5A1_HUMAN
+gpt-5,openai/gpt-5,US20100016372A1,sglt2,31,SC5A2_HUMAN
+gpt-5,openai/gpt-5,US20100178294A1,bace1,4,BACE1_HUMAN
+gpt-5,openai/gpt-5,US20100197697A1,nk3 receptor,40,NK3R_HUMAN
+gpt-5,openai/gpt-5,US20100240644A1,renin,3,RENI_HUMAN
+gpt-5,openai/gpt-5,US20120022058A1,mineralocorticoid receptor (mr),64,MCR_HUMAN
+gpt-5,openai/gpt-5,US20120046266A1,hsp90,38,
+gpt-5,openai/gpt-5,US20120135089A1,mdm2,2,MDM2_HUMAN
+gpt-5,openai/gpt-5,US20120142735A1,tryptase,26,TRYB2_HUMAN
+gpt-5,openai/gpt-5,US20120214811A1,b-raf,26,BRAF_HUMAN
+gpt-5,openai/gpt-5,US20120214811A1,erk1/2,2,
+gpt-5,openai/gpt-5,US20120220621A1,aurora a,6,AURKA_HUMAN
+gpt-5,openai/gpt-5,US20120220621A1,aurora b/incenp,6,AURKB_HUMAN;INCE_HUMAN
+gpt-5,openai/gpt-5,US20120220621A1,pde3a,3,PDE3A_HUMAN
+gpt-5,openai/gpt-5,US20120277220A1,camkiiδ,13,KCC2D_HUMAN
+gpt-5,openai/gpt-5,US20120288492A1,mtor,384,MTOR_HUMAN
+gpt-5,openai/gpt-5,US20120288492A1,pi3k,6,
+gpt-5,openai/gpt-5,US20120288492A1,pi3k p110α/p85α,90,P85A_HUMAN;PK3CA_HUMAN
+gpt-5,openai/gpt-5,US20120288492A1,pi3k p110β/p85α,89,P85A_HUMAN;PK3CB_HUMAN
+gpt-5,openai/gpt-5,US20120309800A1,cyp17,3,CP17A_RAT
+gpt-5,openai/gpt-5,US20120309800A1,cyp2c9;cyp2c19;cyp3a4,9,
+gpt-5,openai/gpt-5,US20120323012A1,melanogenesis pathway,4,
+gpt-5,openai/gpt-5,US20120323012A1,tyrosinase,2,TYRO_MOUSE
+gpt-5,openai/gpt-5,US20130005755A1,delta opioid receptor,12,OPRD_HUMAN
+gpt-5,openai/gpt-5,US20130005755A1,kappa opioid receptor,11,OPRK_HUMAN
+gpt-5,openai/gpt-5,US20130005755A1,mu opioid receptor,24,OPRM_HUMAN
+gpt-5,openai/gpt-5,US20130116228A1,aurora-1,3,AURKB_HUMAN
+gpt-5,openai/gpt-5,US20130116228A1,aurora-2,3,AURKA_HUMAN
+gpt-5,openai/gpt-5,US20130158027A1,nadph oxidase,29,CY24A_HUMAN;CY24B_HUMAN;NCF1_HUMAN;NCF2_HUMAN;NCF4_HUMAN;RAC1_HUMAN;RAC2_HUMAN
+gpt-5,openai/gpt-5,US20130172327A1,cathepsin c,139,CATC_HUMAN
+gpt-5,openai/gpt-5,US20130178505A1,cellular proliferation,136,
+gpt-5,openai/gpt-5,US20130178505A1,eif4e,2,IF4E_HUMAN
+gpt-5,openai/gpt-5,US20130203754A1,"translocator protein (tspo, 18kd)",14,TSPO_RAT
+gpt-5,openai/gpt-5,US20130210846A1,cdk1/cycb,11,CCNB1_HUMAN;CCNB2_HUMAN;CDK1_HUMAN
+gpt-5,openai/gpt-5,US20130210846A1,cdk2/cyce,11,CCNE1_HUMAN;CCNE2_HUMAN;CDK2_HUMAN
+gpt-5,openai/gpt-5,US20130210846A1,vegf receptor tyrosine kinase-2,10,VGFR2_HUMAN
+gpt-5,openai/gpt-5,US20130244958A1,mdm2,50,MDM2_HUMAN
+gpt-5,openai/gpt-5,US20130261103A1,btk,30,BTK_HUMAN;BTK_MOUSE
+gpt-5,openai/gpt-5,US20130338190A1,egfr,12,EGFR_HUMAN
+gpt-5,openai/gpt-5,US20130338190A1,her-2,12,ERBB2_HUMAN
+gpt-5,openai/gpt-5,US20130345272A1,β-secretase,18,BACE1_HUMAN
+gpt-5,openai/gpt-5,US20140121206A1,trpv4,168,TRPV4_HUMAN
+gpt-5,openai/gpt-5,US20140142115A1,kir1.1 channels,9,KCNJ1_HUMAN
+gpt-5,openai/gpt-5,US20140142115A1,renal outer medullary potassium (romk) channel (kir1.1),20,KCNJ1_HUMAN
+gpt-5,openai/gpt-5,US20140148433A1,soluble guanylate cyclase,192,
+gpt-5,openai/gpt-5,US20140221431A1,hdac1,76,HDAC1_HUMAN
+gpt-5,openai/gpt-5,US20140221431A1,hdacs,19,
+gpt-5,openai/gpt-5,US20140221431A1,herg potassium channel,2,KCNE2_HUMAN;KCNH2_HUMAN
+gpt-5,openai/gpt-5,US20140235633A1,hdac1,6,HDAC1_HUMAN
+gpt-5,openai/gpt-5,US20140235633A1,hdacs,21,
+gpt-5,openai/gpt-5,US20140235633A1,herg potassium channel,2,KCNH2_HUMAN
+gpt-5,openai/gpt-5,US20140275020A1,hkir1.1,22,KCNJ1_HUMAN
+gpt-5,openai/gpt-5,US20140275020A1,kir1.1 (romk),15,KCNJ1_HUMAN
+gpt-5,openai/gpt-5,US20140275711A1,parp-1,134,PARP1_HUMAN
+gpt-5,openai/gpt-5,US20140329831A1,dopamine d2 receptor,7,DRD2_HUMAN
+gpt-5,openai/gpt-5,US20140329831A1,dopamine d3 receptor,8,DRD3_HUMAN
+gpt-5,openai/gpt-5,US20140357639A1,pde10a,4,PDE10_HUMAN
+gpt-5,openai/gpt-5,US20140357641A1,ip receptor,10,PI2R_HUMAN
+gpt-5,openai/gpt-5,US20140357858A1,p2x4 receptor,11,P2RX4_HUMAN
+gpt-5,openai/gpt-5,US20150038416A1,glp-1r,378,GLP1R_HUMAN
+gpt-5,openai/gpt-5,US20150265613A1,11-beta-hydroxysteroid dehydrogenase type 1 enzyme,32,DHI1_HUMAN
+gpt-5,openai/gpt-5,US20150265613A1,11-beta-hydroxysteroid dehydrogenase type 2 enzyme,31,DHI2_HUMAN
+gpt-5,openai/gpt-5,US20160159816A1,mknk1,75,MKNK1_HUMAN
+gpt-5,openai/gpt-5,US20160166574A1,gcn2,28,E2AK4_HUMAN
+gpt-5,openai/gpt-5,US20160213652A1,pim-1,297,PIM1_HUMAN
+gpt-5,openai/gpt-5,US20160213652A1,pim1,35,PIM1_HUMAN
+gpt-5,openai/gpt-5,US20160213652A1,pim2,36,PIM2_HUMAN
+gpt-5,openai/gpt-5,US20160257657A1,androgen receptor,37,ANDR_HUMAN
+gpt-5,openai/gpt-5,US20160296506A1,phospholipase d1,3,PLD1_HUMAN
+gpt-5,openai/gpt-5,US20160296506A1,phospholipase d2,3,PLD2_HUMAN
+gpt-5,openai/gpt-5,US20160296506A1,pld1,3,PLD1_HUMAN
+gpt-5,openai/gpt-5,US20160296506A1,pld2,3,PLD2_HUMAN
+gpt-5,openai/gpt-5,US20160318935A1,btk,199,BTK_HUMAN
+gpt-5,openai/gpt-5,US20170313659A1,cftr,498,CFTR_HUMAN
+gpt-5,openai/gpt-5,US20180086760A1,ampc,6,
+gpt-5,openai/gpt-5,US20180086760A1,cmy-37,6,
+gpt-5,openai/gpt-5,US20180086760A1,ctx-m-15,6,
+gpt-5,openai/gpt-5,US20180086760A1,kpc-2,6,
+gpt-5,openai/gpt-5,US20180086760A1,oxa-1,6,
+gpt-5,openai/gpt-5,US20180086760A1,oxa-11,6,
+gpt-5,openai/gpt-5,US20180086760A1,oxa-15,6,
+gpt-5,openai/gpt-5,US20180086760A1,oxa-48,6,
+gpt-5,openai/gpt-5,US20180086760A1,p99 ampc,6,
+gpt-5,openai/gpt-5,US20180086760A1,shv-1,6,
+gpt-5,openai/gpt-5,US20180086760A1,tem-1,6,
+gpt-5,openai/gpt-5,US20180237441A1,perk,187,E2AK3_HUMAN
+gpt-5,openai/gpt-5,US20180250261A1,nanog,1,NANOG_HUMAN
+gpt-5,openai/gpt-5,US20180250261A1,stat3,1,STAT3_HUMAN
+gpt-5,openai/gpt-5,US20180250261A1,stk33,1,STK33_HUMAN
+gpt-5,openai/gpt-5,US20180291030A1,mdm2,54,MDM2_HUMAN
+gpt-5,openai/gpt-5,US20180297994A1,muscarinic m2 receptor,1554,ACM2_HUMAN;ACM2_RAT
+gpt-5,openai/gpt-5,US20180319742A1,cytochrome p450s,24,
+gpt-5,openai/gpt-5,US20180319742A1,herg,9,KCNH2_HUMAN
+gpt-5,openai/gpt-5,US20180319742A1,toll-like receptor-4 (tlr4),24,TLR4_HUMAN
+gpt-5,openai/gpt-5,US20190119273A1,flt3,2,FLT3_HUMAN
+gpt-5,openai/gpt-5,US20190119273A1,fms,2,CSF1R_HUMAN
+gpt-5,openai/gpt-5,US20190119273A1,kit,2,KIT_HUMAN
+gpt-5,openai/gpt-5,US20200190089A1,ca2+ channel,1,
+gpt-5,openai/gpt-5,US20200190089A1,dopamine transporter,1,SC6A3_HUMAN
+gpt-5,openai/gpt-5,US20200190089A1,na+ channel,1,
+gpt-5,openai/gpt-5,US20200190089A1,neutral sphingomyelinase 2,128,NSMA2_HUMAN;NSMA2_MOUSE
+gpt-5,openai/gpt-5,US20200190089A1,α1a adrenergic receptor,1,ADA1A_HUMAN
+gpt-5,openai/gpt-5,US20200308188A1,b-raf,2,BRAF_HUMAN
+gpt-5,openai/gpt-5,US20200308188A1,c-raf,1,RAF1_HUMAN
+gpt-5,openai/gpt-5,US20200308188A1,n-ras,1,RASN_HUMAN
+gpt-5,openai/gpt-5,US20200338073A1,il-22,5,IL22_HUMAN
+gpt-5,openai/gpt-5,US20200338073A1,jak1,45,JAK1_HUMAN
+gpt-5,openai/gpt-5,US20200338073A1,jak1/jak3,39,JAK1_HUMAN;JAK3_HUMAN
+gpt-5,openai/gpt-5,US20200338073A1,jak2,16,JAK2_HUMAN
+gpt-5,openai/gpt-5,US20200338073A1,jak3,45,JAK3_HUMAN
+gpt-5,openai/gpt-5,US20200338073A1,tyk2,16,TYK2_HUMAN
+gpt-5,openai/gpt-5,US20200338073A1,unspecified,164,
+gpt-5,openai/gpt-5,US20200347072A1,influenza a virus minigenome reporter,204,
+gpt-5,openai/gpt-5,US20200347072A1,influenza a/victoria/75 pa(1-209),29,
+gpt-5,openai/gpt-5,US20200347072A1,influenza virus neuraminidase,42,
+gpt-5,openai/gpt-5,US20200347078A1,mglur5,71,GRM5_HUMAN
+gpt-5,openai/gpt-5,US20200390733A1,transthyretin (ttr) wt,2,TTHY_HUMAN
+gpt-5,openai/gpt-5,US20200390733A1,transthyretin (ttr) y78f,3,TTHY_HUMAN
+gpt-5,openai/gpt-5,US20200399277A1,pde1a,16,PDE1A_HUMAN
+gpt-5,openai/gpt-5,US20200399277A1,pde1b,16,PDE1B_HUMAN
+gpt-5,openai/gpt-5,US20200399277A1,pde1c,16,PDE1C_HUMAN
+gpt-5,openai/gpt-5,US20200399277A1,pde3a,16,PDE3A_HUMAN
+gpt-5,openai/gpt-5,US20200399277A1,pde4d,16,PDE4D_HUMAN
+gpt-5,openai/gpt-5,US20200399277A1,pde6a/6b,16,PDE6A_HUMAN;PDE6B_HUMAN
+gpt-5,openai/gpt-5,US20200407363A1,ubiquitin specific protease 7,91,UBP7_HUMAN
+gpt-5,openai/gpt-5,US20210017156A1,cdk2;cyclin e1,287,CCNE1_HUMAN;CDK2_HUMAN
+gpt-5,openai/gpt-5,US20210017156A1,jak1,29,JAK1_HUMAN
+gpt-5,openai/gpt-5,US20210017156A1,jak2,29,JAK2_HUMAN
+gpt-5,openai/gpt-5,US20210070754A1,jak1,15,JAK1_HUMAN
+gpt-5,openai/gpt-5,US20210070754A1,jak2,15,JAK2_HUMAN
+gpt-5,openai/gpt-5,US20210070754A1,jak3,15,JAK3_HUMAN
+gpt-5,openai/gpt-5,US20210070754A1,tyk2,15,TYK2_HUMAN
+gpt-5,openai/gpt-5,US20210107906A1,cytochrome p450,18,
+gpt-5,openai/gpt-5,US20210107906A1,trk a,6,NTRK1_HUMAN
+gpt-5,openai/gpt-5,US20210107906A1,trk b,6,NTRK2_HUMAN
+gpt-5,openai/gpt-5,US20210107906A1,trk c,6,NTRK3_HUMAN
+gpt-5,openai/gpt-5,US20210115049A1,usp1,784,UBP1_HUMAN;UBP1_RAT
+gpt-5,openai/gpt-5,US20210130473A1,activin receptor-like kinase 5 (alk5),249,TGFR1_HUMAN
+gpt-5,openai/gpt-5,US20210130473A1,asgr1,6,ASGR1_HUMAN;ASGR1_RAT
+gpt-5,openai/gpt-5,US20210230148A1,ezh2,160,EZH2_HUMAN
+gpt-5,openai/gpt-5,US20210323982A1,yap/taz-tead,113,TEAD1_HUMAN;TEAD2_HUMAN;TEAD3_HUMAN;TEAD4_HUMAN;WWTR1_HUMAN;YAP1_HUMAN
+gpt-5,openai/gpt-5,US20210395242A1,ahr,23,AHR_HUMAN
+gpt-5,openai/gpt-5,US20210395242A1,cyp1a1,24,CP1A1_HUMAN
+gpt-5,openai/gpt-5,US20220017540A1,task-1,132,KCNK3_HUMAN
+gpt-5,openai/gpt-5,US20220017540A1,task-3,132,KCNK9_HUMAN
+gpt-5,openai/gpt-5,US20220056091A1,il-18 binding protein (il-18bp),2,I18BP_HUMAN
+gpt-5,openai/gpt-5,US20220056091A1,il-18 binding protein (il-18bp) isoform a,2,I18BP_HUMAN
+gpt-5,openai/gpt-5,US20220056091A1,il-18 receptor (il-18r),2,
+gpt-5,openai/gpt-5,US20220056091A1,il-18 receptor alpha subunit (il-18rα),2,IL18R_HUMAN
+gpt-5,openai/gpt-5,US20220056091A1,il-18 receptor alpha/beta heterodimer (il-18rα/β),2,I18RA_HUMAN;IL18R_HUMAN
+gpt-5,openai/gpt-5,US20220073514A1,tgfβr1 (alk5),75,TGFR1_HUMAN
+gpt-5,openai/gpt-5,US20220074941A1,hsp90,7,HS90A_HUMAN
+gpt-5,openai/gpt-5,US20220213047A1,ngca,75,
+gpt-5,openai/gpt-5,US20230054473A1,egfr tmlrcs,93,EGFR_HUMAN
+gpt-5,openai/gpt-5,US20230086884A1,egfr,147,EGFR_HUMAN
+gpt-5,openai/gpt-5,US20230159453A1,norovirus protease,239,
+gpt-5,openai/gpt-5,US20230159453A1,sars2 protease,254,
+gpt-5,openai/gpt-5,US20240066132A1,agouti-related peptide,1,AGRP_HUMAN
+gpt-5,openai/gpt-5,US20240066132A1,apj,3,APJ_HUMAN;APJ_RAT
+gpt-5,openai/gpt-5,US20240066132A1,fgf23 receptor,1,
+gpt-5,openai/gpt-5,US20240066132A1,growth differentiation factor 15,40,GDF15_HUMAN
+gpt-5,openai/gpt-5,US20240066132A1,mc3r,1,MC3R_HUMAN
+gpt-5,openai/gpt-5,US20240066132A1,mc4r,1,MC4R_HUMAN
+gpt-5,openai/gpt-5,US20240066132A1,npff,16,NPFF_HUMAN
+gpt-5,openai/gpt-5,US20240066132A1,oxytocin receptor,4,OXYR_HUMAN;OXYR_RAT
+gpt-5,openai/gpt-5,US20240066132A1,prolactin-inducible protein,2,PIP_MOUSE
+gpt-5,openai/gpt-5,US20240066132A1,rxfp1,5,RXFP1_HUMAN
+gpt-5,openai/gpt-5,US20240083853A1,hsd17b13,255,DHB13_HUMAN
+gpt-5,openai/gpt-5,US20240083898A1,dgkα,15,DGKA_HUMAN
+gpt-5,openai/gpt-5,US20240083898A1,dgkζ,15,DGKZ_HUMAN
+gpt-5,openai/gpt-5,US20240327351A1,dcaf15,173,DCA15_HUMAN
+gpt-5,openai/gpt-5,US20240327351A1,dcaf15;rbm39,173,
+gpt-5,openai/gpt-5,US20240327351A1,rbm39,8,RBM39_HUMAN
+gpt-5,openai/gpt-5,US20240360112A1,ccr2,2,CCR2_HUMAN
+gpt-5,openai/gpt-5,US20240360112A1,ccr5,2,CCR5_HUMAN
+gpt-5,openai/gpt-5,US20240360112A1,cyp1a2,1,CP1A2_HUMAN
+gpt-5,openai/gpt-5,US20240360112A1,cyp2c19,1,CP2CJ_HUMAN
+gpt-5,openai/gpt-5,US20240360112A1,cyp2c9,1,CP2C9_HUMAN
+gpt-5,openai/gpt-5,US20240360112A1,cyp2d6,1,CP2D6_HUMAN
+gpt-5,openai/gpt-5,US20240360112A1,cyp3a4,1,CP3A4_HUMAN
+gpt-5,openai/gpt-5,US20240382475A1,sos1,57,SOS1_HUMAN
+gpt-5,openai/gpt-5,US20250171452A1,"indoleamine 2,3-dioxygenase 1",51,I23O1_HUMAN
+gpt-5,openai/gpt-5,US20250171452A1,"indoleamine 2,3-dioxygenase 2",154,I23O2_HUMAN
+gpt-5,openai/gpt-5,US20250214991A1,crbn;ddb1,286,CRBN_HUMAN;DDB1_HUMAN
+gpt-5,openai/gpt-5,US20250214991A1,ikzf1,536,IKZF1_HUMAN
+gpt-5,openai/gpt-5,US20250214991A1,ikzf2,794,IKZF2_HUMAN
+gpt-5,openai/gpt-5,US20250277012A1,ferroportin,302,S40A1_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20020037893A1,nicotinic acetyl choline receptors,18,ACHA4_RAT;ACHB2_RAT
+gpt-5-mini,openai/gpt-5-mini,US20020183329A1,5-ht1a receptor,2,5HT1A_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20020183329A1,serotonin transporter,1,SC6A4_RAT
+gpt-5-mini,openai/gpt-5-mini,US20040092526A1,5-ht6 receptor,25,5HT6R_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20050277685A1,ppar delta,198,PPARD_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20050277685A1,ppar gamma,198,PPARG_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20050282811A1,histamine h3 receptors,20,HRH3_RAT
+gpt-5-mini,openai/gpt-5-mini,US20060063723A1,estrogen receptor alpha (erα),2,ESR1_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20060063723A1,estrogen receptor beta (erβ),2,ESR2_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20060135601A1,lxr alpha,2,NR1H3_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20060135601A1,lxr beta,2,NR1H2_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20060167035A1,ephb4,7,EPHB4_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20070037857A1,ghs-r 1a,114,GHSR_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20070037857A1,motilin receptor 1a (mtl-r1a),2,MTLR_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20070049587A1,coagulation factor xa,4,FA10_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20070161643A1,thrombin,1,THRB_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20070161646A1,ccr5,16,CCR5_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20070185191A1,prostaglandin ep2 receptor,3,PE2R2_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20070185191A1,prostaglandin ep4 receptor,10,PE2R4_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20080051416A1,p38,5,
+gpt-5-mini,openai/gpt-5-mini,US20080051416A1,p38α,31,MK14_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20080125424A1,calcium sensing receptor,113,CASR_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20080161371A1,δf508-cftr,26,CFTR_MOUSE
+gpt-5-mini,openai/gpt-5-mini,US20080242671A1,cathepsin k,63,CATK_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20080242671A1,cathepsin s,273,CATS_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20080306044A1,v1a receptor,68,V1AR_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20080306044A1,v2 receptor,65,V2R_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20090054452A1,hsp90,12,
+gpt-5-mini,openai/gpt-5-mini,US20090088569A1,dipeptidylpeptidase-iv (dpp-iv),6,DPP4_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20090170847A1,aurora kinase a,10,
+gpt-5-mini,openai/gpt-5-mini,US20090170847A1,c-jun n-terminal kinase-1 (jnk-1),6,
+gpt-5-mini,openai/gpt-5-mini,US20090170847A1,cyclin-dependent kinase-2 (cdk-2),9,
+gpt-5-mini,openai/gpt-5-mini,US20090170847A1,extracellular signal-regulated kinase-1 (erk-1),3,
+gpt-5-mini,openai/gpt-5-mini,US20090170847A1,glycogen synthase kinase-3 (gsk-3),12,
+gpt-5-mini,openai/gpt-5-mini,US20090170847A1,kinase insert domain protein receptor (kdr),6,
+gpt-5-mini,openai/gpt-5-mini,US20090170847A1,p38 mitogen activated protein kinase (mapk),3,
+gpt-5-mini,openai/gpt-5-mini,US20090170847A1,pyruvate dehydrogenase kinase-1 (pdk-1),2,
+gpt-5-mini,openai/gpt-5-mini,US20090215822A1,mglur5,56,GRM5_RAT
+gpt-5-mini,openai/gpt-5-mini,US20090226379A1,m2 muscarinic receptor,2,ACM2_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20090226379A1,m3 muscarinic receptor,3,ACM3_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20090270611A1,histamine h4 receptor,177,HRH4_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20100016372A1,sglt1,27,SC5A1_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20100016372A1,sglt2,31,SC5A2_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20100178294A1,bace1,4,BACE1_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20100197697A1,nk3 receptor,40,NK3R_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20100240644A1,renin,3,RENI_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20120022058A1,mineralocorticoid receptor (mr),64,MCR_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20120046266A1,hsp90,38,HS90A_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20120135089A1,mdm2,2,MDM2_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20120142735A1,tryptase,26,TRYB2_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20120214811A1,b-raf,26,BRAF_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20120214811A1,erk1/2,2,
+gpt-5-mini,openai/gpt-5-mini,US20120220621A1,aurora a,6,AURKA_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20120220621A1,aurora b/incenp,6,AURKB_HUMAN;BIRC5_HUMAN;BOREA_HUMAN;INCE_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20120220621A1,pde3a,3,PDE3A_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20120277220A1,camkiiδ,13,KCC2D_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20120288492A1,mtor,384,MTOR_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20120288492A1,pi3k,6,
+gpt-5-mini,openai/gpt-5-mini,US20120288492A1,pi3k p110α/p85α,90,P85A_HUMAN;PK3CA_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20120288492A1,pi3k p110β/p85α,89,P85A_HUMAN;PK3CB_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20120309800A1,cyp17,3,CP17A_RAT
+gpt-5-mini,openai/gpt-5-mini,US20120309800A1,cyp2c9;cyp2c19;cyp3a4,9,
+gpt-5-mini,openai/gpt-5-mini,US20120323012A1,melanogenesis pathway,4,
+gpt-5-mini,openai/gpt-5-mini,US20120323012A1,tyrosinase,2,TYRO_MOUSE
+gpt-5-mini,openai/gpt-5-mini,US20130005755A1,delta opioid receptor,12,OPRD_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20130005755A1,kappa opioid receptor,11,OPRK_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20130005755A1,mu opioid receptor,24,OPRM_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20130116228A1,aurora-1,3,AURKB_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20130116228A1,aurora-2,3,AURKA_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20130158027A1,nadph oxidase,29,CY24A_HUMAN;CY24B_HUMAN;CYBC1_HUMAN;NCF1_HUMAN;NCF2_HUMAN;NCF4_HUMAN;RAC1_HUMAN;RAC2_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20130172327A1,cathepsin c,139,CATC_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20130178505A1,cellular proliferation,136,
+gpt-5-mini,openai/gpt-5-mini,US20130178505A1,eif4e,2,IF4E_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20130203754A1,"translocator protein (tspo, 18kd)",14,TSPO_RAT
+gpt-5-mini,openai/gpt-5-mini,US20130210846A1,cdk1/cycb,11,CCNB1_HUMAN;CCNB2_HUMAN;CDK1_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20130210846A1,cdk2/cyce,11,CCNE1_HUMAN;CCNE2_HUMAN;CDK2_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20130210846A1,vegf receptor tyrosine kinase-2,10,VGFR2_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20130244958A1,mdm2,50,MDM2_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20130261103A1,btk,30,BTK_HUMAN;BTK_MOUSE
+gpt-5-mini,openai/gpt-5-mini,US20130338190A1,egfr,12,EGFR_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20130338190A1,her-2,12,ERBB2_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20130345272A1,β-secretase,18,BACE1_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20140121206A1,trpv4,168,TRPV4_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20140142115A1,kir1.1 channels,9,KCNJ1_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20140142115A1,renal outer medullary potassium (romk) channel (kir1.1),20,KCNJ1_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20140148433A1,soluble guanylate cyclase,192,
+gpt-5-mini,openai/gpt-5-mini,US20140221431A1,hdac1,76,HDAC1_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20140221431A1,hdacs,19,
+gpt-5-mini,openai/gpt-5-mini,US20140221431A1,herg potassium channel,2,KCNH2_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20140235633A1,hdac1,6,HDAC1_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20140235633A1,hdacs,21,
+gpt-5-mini,openai/gpt-5-mini,US20140235633A1,herg potassium channel,2,KCNH2_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20140275020A1,hkir1.1,22,
+gpt-5-mini,openai/gpt-5-mini,US20140275020A1,kir1.1 (romk),15,
+gpt-5-mini,openai/gpt-5-mini,US20140275711A1,parp-1,134,PARP1_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20140329831A1,dopamine d2 receptor,7,DRD2_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20140329831A1,dopamine d3 receptor,8,DRD3_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20140357639A1,pde10a,4,PDE10_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20140357641A1,ip receptor,10,PI2R_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20140357858A1,p2x4 receptor,11,P2RX4_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20150038416A1,glp-1r,378,GLP1R_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20150265613A1,11-beta-hydroxysteroid dehydrogenase type 1 enzyme,32,DHI1_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20150265613A1,11-beta-hydroxysteroid dehydrogenase type 2 enzyme,31,DHI2_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20160159816A1,mknk1,75,MKNK1_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20160166574A1,gcn2,28,E2AK4_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20160213652A1,pim-1,297,PIM1_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20160213652A1,pim1,35,PIM1_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20160213652A1,pim2,36,PIM2_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20160257657A1,androgen receptor,37,ANDR_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20160296506A1,phospholipase d1,3,PLD1_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20160296506A1,phospholipase d2,3,PLD2_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20160296506A1,pld1,3,PLD1_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20160296506A1,pld2,3,PLD2_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20160318935A1,btk,199,BTK_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20170313659A1,cftr,498,CFTR_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20180086760A1,ampc,6,
+gpt-5-mini,openai/gpt-5-mini,US20180086760A1,cmy-37,6,
+gpt-5-mini,openai/gpt-5-mini,US20180086760A1,ctx-m-15,6,
+gpt-5-mini,openai/gpt-5-mini,US20180086760A1,kpc-2,6,
+gpt-5-mini,openai/gpt-5-mini,US20180086760A1,oxa-1,6,
+gpt-5-mini,openai/gpt-5-mini,US20180086760A1,oxa-11,6,
+gpt-5-mini,openai/gpt-5-mini,US20180086760A1,oxa-15,6,
+gpt-5-mini,openai/gpt-5-mini,US20180086760A1,oxa-48,6,
+gpt-5-mini,openai/gpt-5-mini,US20180086760A1,p99 ampc,6,
+gpt-5-mini,openai/gpt-5-mini,US20180086760A1,shv-1,6,
+gpt-5-mini,openai/gpt-5-mini,US20180086760A1,tem-1,6,
+gpt-5-mini,openai/gpt-5-mini,US20180237441A1,perk,187,E2AK3_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20180250261A1,nanog,1,NANOG_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20180250261A1,stat3,1,STAT3_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20180250261A1,stk33,1,STK33_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20180291030A1,mdm2,54,MDM2_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20180297994A1,muscarinic m2 receptor,1554,ACM2_HUMAN;ACM2_RAT
+gpt-5-mini,openai/gpt-5-mini,US20180319742A1,cytochrome p450s,24,
+gpt-5-mini,openai/gpt-5-mini,US20180319742A1,herg,9,KCNH2_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20180319742A1,toll-like receptor-4 (tlr4),24,TLR4_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20190119273A1,flt3,2,FLT3_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20190119273A1,fms,2,CSF1R_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20190119273A1,kit,2,KIT_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20200190089A1,ca2+ channel,1,
+gpt-5-mini,openai/gpt-5-mini,US20200190089A1,dopamine transporter,1,SC6A3_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20200190089A1,na+ channel,1,
+gpt-5-mini,openai/gpt-5-mini,US20200190089A1,neutral sphingomyelinase 2,128,NSMA2_HUMAN;NSMA2_MOUSE
+gpt-5-mini,openai/gpt-5-mini,US20200190089A1,α1a adrenergic receptor,1,ADA1A_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20200308188A1,b-raf,2,BRAF_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20200308188A1,c-raf,1,RAF1_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20200308188A1,n-ras,1,RASN_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20200338073A1,il-22,5,IL22_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20200338073A1,jak1,45,JAK1_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20200338073A1,jak1/jak3,39,
+gpt-5-mini,openai/gpt-5-mini,US20200338073A1,jak2,16,JAK2_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20200338073A1,jak3,45,JAK3_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20200338073A1,tyk2,16,TYK2_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20200338073A1,unspecified,164,
+gpt-5-mini,openai/gpt-5-mini,US20200347072A1,influenza a virus minigenome reporter,204,
+gpt-5-mini,openai/gpt-5-mini,US20200347072A1,influenza a/victoria/75 pa(1-209),29,
+gpt-5-mini,openai/gpt-5-mini,US20200347072A1,influenza virus neuraminidase,42,
+gpt-5-mini,openai/gpt-5-mini,US20200347078A1,mglur5,71,GRM5_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20200390733A1,transthyretin (ttr) wt,2,TTHY_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20200390733A1,transthyretin (ttr) y78f,3,TTHY_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20200399277A1,pde1a,16,PDE1A_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20200399277A1,pde1b,16,PDE1B_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20200399277A1,pde1c,16,PDE1C_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20200399277A1,pde3a,16,PDE3A_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20200399277A1,pde4d,16,PDE4D_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20200399277A1,pde6a/6b,16,CNRG_HUMAN;PDE6A_HUMAN;PDE6B_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20200407363A1,ubiquitin specific protease 7,91,UBP7_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20210017156A1,cdk2;cyclin e1,287,CCNE1_HUMAN;CDK2_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20210017156A1,jak1,29,JAK1_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20210017156A1,jak2,29,JAK2_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20210070754A1,jak1,15,JAK1_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20210070754A1,jak2,15,JAK2_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20210070754A1,jak3,15,JAK3_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20210070754A1,tyk2,15,TYK2_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20210107906A1,cytochrome p450,18,
+gpt-5-mini,openai/gpt-5-mini,US20210107906A1,trk a,6,NTRK1_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20210107906A1,trk b,6,NTRK2_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20210107906A1,trk c,6,NTRK3_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20210115049A1,usp1,784,UBP1_HUMAN;UBP1_RAT
+gpt-5-mini,openai/gpt-5-mini,US20210130473A1,activin receptor-like kinase 5 (alk5),249,TGFR1_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20210130473A1,asgr1,6,ASGR1_HUMAN;ASGR1_RAT
+gpt-5-mini,openai/gpt-5-mini,US20210230148A1,ezh2,160,EZH2_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20210323982A1,yap/taz-tead,113,TEAD1_HUMAN;TEAD2_HUMAN;TEAD3_HUMAN;TEAD4_HUMAN;WWTR1_HUMAN;YAP1_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20210395242A1,ahr,23,AHR_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20210395242A1,cyp1a1,24,CP1A1_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20220017540A1,task-1,132,KCNK3_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20220017540A1,task-3,132,KCNK9_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20220056091A1,il-18 binding protein (il-18bp),2,I18BP_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20220056091A1,il-18 binding protein (il-18bp) isoform a,2,I18BP_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20220056091A1,il-18 receptor (il-18r),2,
+gpt-5-mini,openai/gpt-5-mini,US20220056091A1,il-18 receptor alpha subunit (il-18rα),2,IL18R_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20220056091A1,il-18 receptor alpha/beta heterodimer (il-18rα/β),2,FOS_HUMAN;I18BP_HUMAN;I18RA_HUMAN;IKKA_HUMAN;IKKB_HUMAN;IL18R_HUMAN;IL18_HUMAN;IRAK1_HUMAN;IRAK2_HUMAN;IRAK4_HUMAN;JUN_HUMAN;M3K7_HUMAN;MK08_HUMAN;MK09_HUMAN;MK14_HUMAN;MYD88_HUMAN;NEMO_HUMAN;NFKB1_HUMAN;TAB1_HUMAN;TAB2_HUMAN;TAB3_HUMAN;TF65_HUMAN;TRAF6_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20220073514A1,tgfβr1 (alk5),75,TGFR1_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20220074941A1,hsp90,7,HS90A_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20220213047A1,ngca,75,
+gpt-5-mini,openai/gpt-5-mini,US20230054473A1,egfr tmlrcs,93,EGFR_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20230086884A1,egfr,147,EGFR_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20230159453A1,norovirus protease,239,
+gpt-5-mini,openai/gpt-5-mini,US20230159453A1,sars2 protease,254,
+gpt-5-mini,openai/gpt-5-mini,US20240066132A1,agouti-related peptide,1,AGRP_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20240066132A1,apj,3,APJ_HUMAN;APJ_RAT
+gpt-5-mini,openai/gpt-5-mini,US20240066132A1,fgf23 receptor,1,FGFR1_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20240066132A1,growth differentiation factor 15,40,GDF15_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20240066132A1,mc3r,1,MC3R_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20240066132A1,mc4r,1,MC4R_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20240066132A1,npff,16,NPFF_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20240066132A1,oxytocin receptor,4,OXYR_HUMAN;OXYR_RAT
+gpt-5-mini,openai/gpt-5-mini,US20240066132A1,prolactin-inducible protein,2,PIP_MOUSE
+gpt-5-mini,openai/gpt-5-mini,US20240066132A1,rxfp1,5,RXFP1_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20240083853A1,hsd17b13,255,DHB13_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20240083898A1,dgkα,15,DGKA_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20240083898A1,dgkζ,15,DGKZ_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20240327351A1,dcaf15,173,DCA15_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20240327351A1,dcaf15;rbm39,173,CUL4A_HUMAN;CUL4B_HUMAN;DCA15_HUMAN;DDA1_HUMAN;DDB1_HUMAN;RBM39_HUMAN;RBX1_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20240327351A1,rbm39,8,RBM39_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20240360112A1,ccr2,2,CCR2_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20240360112A1,ccr5,2,CCR5_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20240360112A1,cyp1a2,1,CP1A2_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20240360112A1,cyp2c19,1,CP2CJ_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20240360112A1,cyp2c9,1,CP2C9_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20240360112A1,cyp2d6,1,CP2D6_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20240360112A1,cyp3a4,1,CP3A4_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20240382475A1,sos1,57,SOS1_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20250171452A1,"indoleamine 2,3-dioxygenase 1",51,I23O1_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20250171452A1,"indoleamine 2,3-dioxygenase 2",154,I23O2_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20250214991A1,crbn;ddb1,286,CRBN_HUMAN;CUL4A_HUMAN;CUL4B_HUMAN;DDB1_HUMAN;RBX1_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20250214991A1,ikzf1,536,IKZF1_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20250214991A1,ikzf2,794,IKZF2_HUMAN
+gpt-5-mini,openai/gpt-5-mini,US20250277012A1,ferroportin,302,S40A1_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20020037893A1,nicotinic acetyl choline receptors,18,ACHA4_RAT;ACHB2_RAT
+gemini-2.5-flash,google/gemini-2.5-flash,US20020183329A1,5-ht1a receptor,2,5HT1A_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20020183329A1,serotonin transporter,1,SC6A4_RAT
+gemini-2.5-flash,google/gemini-2.5-flash,US20040092526A1,5-ht6 receptor,25,5HT6R_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20050277685A1,ppar delta,198,PPARD_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20050277685A1,ppar gamma,198,PPARG_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20050282811A1,histamine h3 receptors,20,HRH3_RAT
+gemini-2.5-flash,google/gemini-2.5-flash,US20060063723A1,estrogen receptor alpha (erα),2,ESR1_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20060063723A1,estrogen receptor beta (erβ),2,ESR2_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20060135601A1,lxr alpha,2,NR1H3_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20060135601A1,lxr beta,2,NR1H2_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20060167035A1,ephb4,7,EPHB4_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20070037857A1,ghs-r 1a,114,GHSR_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20070037857A1,motilin receptor 1a (mtl-r1a),2,
+gemini-2.5-flash,google/gemini-2.5-flash,US20070049587A1,coagulation factor xa,4,FA10_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20070161643A1,thrombin,1,THRB_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20070161646A1,ccr5,16,CCR5_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20070185191A1,prostaglandin ep2 receptor,3,PE2R2_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20070185191A1,prostaglandin ep4 receptor,10,PE2R4_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20080051416A1,p38,5,MK14_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20080051416A1,p38α,31,MK14_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20080125424A1,calcium sensing receptor,113,CASR_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20080161371A1,δf508-cftr,26,CFTR_MOUSE
+gemini-2.5-flash,google/gemini-2.5-flash,US20080242671A1,cathepsin k,63,CATK_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20080242671A1,cathepsin s,273,CATS_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20080306044A1,v1a receptor,68,V1AR_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20080306044A1,v2 receptor,65,V2R_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20090054452A1,hsp90,12,HS90A_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20090088569A1,dipeptidylpeptidase-iv (dpp-iv),6,DPP4_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20090170847A1,aurora kinase a,10,AURKA_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20090170847A1,c-jun n-terminal kinase-1 (jnk-1),6,MK08_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20090170847A1,cyclin-dependent kinase-2 (cdk-2),9,CDK2_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20090170847A1,extracellular signal-regulated kinase-1 (erk-1),3,MK03_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20090170847A1,glycogen synthase kinase-3 (gsk-3),12,GSK3A_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20090170847A1,kinase insert domain protein receptor (kdr),6,VGFR2_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20090170847A1,p38 mitogen activated protein kinase (mapk),3,MK14_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20090170847A1,pyruvate dehydrogenase kinase-1 (pdk-1),2,PDK1_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20090215822A1,mglur5,56,GRM5_RAT
+gemini-2.5-flash,google/gemini-2.5-flash,US20090226379A1,m2 muscarinic receptor,2,ACM2_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20090226379A1,m3 muscarinic receptor,3,ACM3_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20090270611A1,histamine h4 receptor,177,HRH4_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20100016372A1,sglt1,27,SC5A1_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20100016372A1,sglt2,31,SC5A2_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20100178294A1,bace1,4,BACE1_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20100197697A1,nk3 receptor,40,NK3R_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20100240644A1,renin,3,RENI_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20120022058A1,mineralocorticoid receptor (mr),64,
+gemini-2.5-flash,google/gemini-2.5-flash,US20120046266A1,hsp90,38,HS90A_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20120135089A1,mdm2,2,MDM2_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20120142735A1,tryptase,26,TRYB1_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20120214811A1,b-raf,26,BRAF_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20120214811A1,erk1/2,2,
+gemini-2.5-flash,google/gemini-2.5-flash,US20120220621A1,aurora a,6,AURKA_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20120220621A1,aurora b/incenp,6,AURKB_HUMAN;INCE_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20120220621A1,pde3a,3,PDE3A_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20120277220A1,camkiiδ,13,KCC2D_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20120288492A1,mtor,384,MTOR_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20120288492A1,pi3k,6,
+gemini-2.5-flash,google/gemini-2.5-flash,US20120288492A1,pi3k p110α/p85α,90,P85A_HUMAN;PK3CA_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20120288492A1,pi3k p110β/p85α,89,P85A_HUMAN;PK3CB_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20120309800A1,cyp17,3,CP17A_RAT
+gemini-2.5-flash,google/gemini-2.5-flash,US20120309800A1,cyp2c9;cyp2c19;cyp3a4,9,
+gemini-2.5-flash,google/gemini-2.5-flash,US20120323012A1,melanogenesis pathway,4,
+gemini-2.5-flash,google/gemini-2.5-flash,US20120323012A1,tyrosinase,2,TYRO_MOUSE
+gemini-2.5-flash,google/gemini-2.5-flash,US20130005755A1,delta opioid receptor,12,OPRD_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20130005755A1,kappa opioid receptor,11,OPRK_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20130005755A1,mu opioid receptor,24,OPRM_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20130116228A1,aurora-1,3,AURKA_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20130116228A1,aurora-2,3,AURKB_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20130158027A1,nadph oxidase,29,CY24A_HUMAN;DUOX1_HUMAN;DUOX2_HUMAN;NCF1_HUMAN;NCF2_HUMAN;NCF4_HUMAN;NOX1_HUMAN;NOX3_HUMAN;NOX4_HUMAN;NOX5_HUMAN;RAC1_HUMAN;RAC2_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20130172327A1,cathepsin c,139,CATC_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20130178505A1,cellular proliferation,136,
+gemini-2.5-flash,google/gemini-2.5-flash,US20130178505A1,eif4e,2,IF4E_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20130203754A1,"translocator protein (tspo, 18kd)",14,TSPO_RAT
+gemini-2.5-flash,google/gemini-2.5-flash,US20130210846A1,cdk1/cycb,11,CCNB1_HUMAN;CDK1_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20130210846A1,cdk2/cyce,11,CCNE1_HUMAN;CDK2_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20130210846A1,vegf receptor tyrosine kinase-2,10,VGFR2_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20130244958A1,mdm2,50,MDM2_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20130261103A1,btk,30,BTK_HUMAN;BTK_MOUSE
+gemini-2.5-flash,google/gemini-2.5-flash,US20130338190A1,egfr,12,EGFR_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20130338190A1,her-2,12,ERBB2_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20130345272A1,β-secretase,18,BACE1_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20140121206A1,trpv4,168,TRPV4_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20140142115A1,kir1.1 channels,9,KCNJ1_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20140142115A1,renal outer medullary potassium (romk) channel (kir1.1),20,KCNJ1_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20140148433A1,soluble guanylate cyclase,192,GCYA1_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20140221431A1,hdac1,76,HDAC1_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20140221431A1,hdacs,19,
+gemini-2.5-flash,google/gemini-2.5-flash,US20140221431A1,herg potassium channel,2,KCNH2_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20140235633A1,hdac1,6,HDAC1_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20140235633A1,hdacs,21,
+gemini-2.5-flash,google/gemini-2.5-flash,US20140235633A1,herg potassium channel,2,KCNH2_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20140275020A1,hkir1.1,22,KCNJ1_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20140275020A1,kir1.1 (romk),15,KCNJ1_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20140275711A1,parp-1,134,PARP1_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20140329831A1,dopamine d2 receptor,7,DRD2_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20140329831A1,dopamine d3 receptor,8,DRD3_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20140357639A1,pde10a,4,PDE10_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20140357641A1,ip receptor,10,PI2R_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20140357858A1,p2x4 receptor,11,P2RX4_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20150038416A1,glp-1r,378,GLP1R_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20150265613A1,11-beta-hydroxysteroid dehydrogenase type 1 enzyme,32,DHI1_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20150265613A1,11-beta-hydroxysteroid dehydrogenase type 2 enzyme,31,DHI2_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20160159816A1,mknk1,75,MKNK1_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20160166574A1,gcn2,28,E2AK4_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20160213652A1,pim-1,297,PIM1_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20160213652A1,pim1,35,PIM1_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20160213652A1,pim2,36,PIM2_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20160257657A1,androgen receptor,37,ANDR_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20160296506A1,phospholipase d1,3,PLD1_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20160296506A1,phospholipase d2,3,PLD2_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20160296506A1,pld1,3,PLD1_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20160296506A1,pld2,3,PLD2_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20160318935A1,btk,199,BTK_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20170313659A1,cftr,498,CFTR_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20180086760A1,ampc,6,
+gemini-2.5-flash,google/gemini-2.5-flash,US20180086760A1,cmy-37,6,
+gemini-2.5-flash,google/gemini-2.5-flash,US20180086760A1,ctx-m-15,6,
+gemini-2.5-flash,google/gemini-2.5-flash,US20180086760A1,kpc-2,6,
+gemini-2.5-flash,google/gemini-2.5-flash,US20180086760A1,oxa-1,6,
+gemini-2.5-flash,google/gemini-2.5-flash,US20180086760A1,oxa-11,6,
+gemini-2.5-flash,google/gemini-2.5-flash,US20180086760A1,oxa-15,6,
+gemini-2.5-flash,google/gemini-2.5-flash,US20180086760A1,oxa-48,6,
+gemini-2.5-flash,google/gemini-2.5-flash,US20180086760A1,p99 ampc,6,
+gemini-2.5-flash,google/gemini-2.5-flash,US20180086760A1,shv-1,6,
+gemini-2.5-flash,google/gemini-2.5-flash,US20180086760A1,tem-1,6,
+gemini-2.5-flash,google/gemini-2.5-flash,US20180237441A1,perk,187,E2AK3_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20180250261A1,nanog,1,NANOG_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20180250261A1,stat3,1,STAT3_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20180250261A1,stk33,1,STK33_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20180291030A1,mdm2,54,MDM2_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20180297994A1,muscarinic m2 receptor,1554,ACM2_HUMAN;ACM2_RAT
+gemini-2.5-flash,google/gemini-2.5-flash,US20180319742A1,cytochrome p450s,24,
+gemini-2.5-flash,google/gemini-2.5-flash,US20180319742A1,herg,9,KCNH2_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20180319742A1,toll-like receptor-4 (tlr4),24,
+gemini-2.5-flash,google/gemini-2.5-flash,US20190119273A1,flt3,2,FLT3_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20190119273A1,fms,2,CSF1R_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20190119273A1,kit,2,KIT_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20200190089A1,ca2+ channel,1,
+gemini-2.5-flash,google/gemini-2.5-flash,US20200190089A1,dopamine transporter,1,SC6A3_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20200190089A1,na+ channel,1,
+gemini-2.5-flash,google/gemini-2.5-flash,US20200190089A1,neutral sphingomyelinase 2,128,NSMA2_HUMAN;NSMA2_MOUSE
+gemini-2.5-flash,google/gemini-2.5-flash,US20200190089A1,α1a adrenergic receptor,1,ADA1A_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20200308188A1,b-raf,2,BRAF_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20200308188A1,c-raf,1,RAF1_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20200308188A1,n-ras,1,RASN_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20200338073A1,il-22,5,IL22_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20200338073A1,jak1,45,JAK1_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20200338073A1,jak1/jak3,39,JAK1_HUMAN;JAK3_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20200338073A1,jak2,16,JAK2_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20200338073A1,jak3,45,JAK3_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20200338073A1,tyk2,16,TYK2_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20200338073A1,unspecified,164,
+gemini-2.5-flash,google/gemini-2.5-flash,US20200347072A1,influenza a virus minigenome reporter,204,
+gemini-2.5-flash,google/gemini-2.5-flash,US20200347072A1,influenza a/victoria/75 pa(1-209),29,
+gemini-2.5-flash,google/gemini-2.5-flash,US20200347072A1,influenza virus neuraminidase,42,
+gemini-2.5-flash,google/gemini-2.5-flash,US20200347078A1,mglur5,71,GRM5_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20200390733A1,transthyretin (ttr) wt,2,TTHY_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20200390733A1,transthyretin (ttr) y78f,3,TTHY_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20200399277A1,pde1a,16,PDE1A_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20200399277A1,pde1b,16,PDE1B_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20200399277A1,pde1c,16,PDE1C_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20200399277A1,pde3a,16,PDE3A_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20200399277A1,pde4d,16,PDE4D_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20200399277A1,pde6a/6b,16,PDE6A_HUMAN;PDE6B_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20200407363A1,ubiquitin specific protease 7,91,UBP7_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20210017156A1,cdk2;cyclin e1,287,CCNE1_HUMAN;CDK2_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20210017156A1,jak1,29,JAK1_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20210017156A1,jak2,29,JAK2_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20210070754A1,jak1,15,JAK1_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20210070754A1,jak2,15,JAK2_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20210070754A1,jak3,15,JAK3_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20210070754A1,tyk2,15,TYK2_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20210107906A1,cytochrome p450,18,
+gemini-2.5-flash,google/gemini-2.5-flash,US20210107906A1,trk a,6,NTRK1_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20210107906A1,trk b,6,NTRK2_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20210107906A1,trk c,6,NTRK3_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20210115049A1,usp1,784,UBP1_HUMAN;UBP1_RAT
+gemini-2.5-flash,google/gemini-2.5-flash,US20210130473A1,activin receptor-like kinase 5 (alk5),249,ACV1B_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20210130473A1,asgr1,6,ASGR1_HUMAN;ASGR1_RAT
+gemini-2.5-flash,google/gemini-2.5-flash,US20210230148A1,ezh2,160,EZH2_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20210323982A1,yap/taz-tead,113,TEAD1_HUMAN;TEAD2_HUMAN;TEAD3_HUMAN;TEAD4_HUMAN;WWTR1_HUMAN;YAP1_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20210395242A1,ahr,23,AHR_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20210395242A1,cyp1a1,24,CP1A1_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20220017540A1,task-1,132,KCNK3_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20220017540A1,task-3,132,KCNK9_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20220056091A1,il-18 binding protein (il-18bp),2,I18BP_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20220056091A1,il-18 binding protein (il-18bp) isoform a,2,I18BP_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20220056091A1,il-18 receptor (il-18r),2,I18RA_HUMAN;IL18R_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20220056091A1,il-18 receptor alpha subunit (il-18rα),2,I18RA_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20220056091A1,il-18 receptor alpha/beta heterodimer (il-18rα/β),2,I18RA_HUMAN;IL18R_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20220073514A1,tgfβr1 (alk5),75,TGFR1_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20220074941A1,hsp90,7,HS90A_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20220213047A1,ngca,75,
+gemini-2.5-flash,google/gemini-2.5-flash,US20230054473A1,egfr tmlrcs,93,EGFR_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20230086884A1,egfr,147,EGFR_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20230159453A1,norovirus protease,239,
+gemini-2.5-flash,google/gemini-2.5-flash,US20230159453A1,sars2 protease,254,
+gemini-2.5-flash,google/gemini-2.5-flash,US20240066132A1,agouti-related peptide,1,AGRP_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20240066132A1,apj,3,APJ_HUMAN;APJ_RAT
+gemini-2.5-flash,google/gemini-2.5-flash,US20240066132A1,fgf23 receptor,1,FGFR1_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20240066132A1,growth differentiation factor 15,40,GDF15_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20240066132A1,mc3r,1,MC3R_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20240066132A1,mc4r,1,MC4R_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20240066132A1,npff,16,NPFF_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20240066132A1,oxytocin receptor,4,OXYR_HUMAN;OXYR_RAT
+gemini-2.5-flash,google/gemini-2.5-flash,US20240066132A1,prolactin-inducible protein,2,PIP_MOUSE
+gemini-2.5-flash,google/gemini-2.5-flash,US20240066132A1,rxfp1,5,RXFP1_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20240083853A1,hsd17b13,255,DHB13_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20240083898A1,dgkα,15,DGKA_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20240083898A1,dgkζ,15,DGKZ_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20240327351A1,dcaf15,173,DCA15_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20240327351A1,dcaf15;rbm39,173,DCA15_HUMAN;RBM39_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20240327351A1,rbm39,8,RBM39_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20240360112A1,ccr2,2,CCR2_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20240360112A1,ccr5,2,CCR5_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20240360112A1,cyp1a2,1,CP1A2_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20240360112A1,cyp2c19,1,CP2CJ_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20240360112A1,cyp2c9,1,CP2C9_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20240360112A1,cyp2d6,1,CP2D6_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20240360112A1,cyp3a4,1,CP3A4_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20240382475A1,sos1,57,SOS1_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20250171452A1,"indoleamine 2,3-dioxygenase 1",51,I23O1_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20250171452A1,"indoleamine 2,3-dioxygenase 2",154,I23O2_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20250214991A1,crbn;ddb1,286,CRBN_HUMAN;DDB1_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20250214991A1,ikzf1,536,IKZF1_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20250214991A1,ikzf2,794,IKZF2_HUMAN
+gemini-2.5-flash,google/gemini-2.5-flash,US20250277012A1,ferroportin,302,S40A1_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20020037893A1,nicotinic acetyl choline receptors,18,ACHA4_RAT;ACHB2_RAT
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20020183329A1,5-ht1a receptor,2,5HT1A_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20020183329A1,serotonin transporter,1,SC6A4_RAT
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20040092526A1,5-ht6 receptor,25,5HT6R_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20050277685A1,ppar delta,198,PPARD_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20050277685A1,ppar gamma,198,PPARG_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20050282811A1,histamine h3 receptors,20,HRH3_RAT
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20060063723A1,estrogen receptor alpha (erα),2,ESR1_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20060063723A1,estrogen receptor beta (erβ),2,ESR2_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20060135601A1,lxr alpha,2,NR1H3_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20060135601A1,lxr beta,2,NR1H2_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20060167035A1,ephb4,7,EPHB4_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20070037857A1,ghs-r 1a,114,GHSR_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20070037857A1,motilin receptor 1a (mtl-r1a),2,MTLR_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20070049587A1,coagulation factor xa,4,FA10_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20070161643A1,thrombin,1,THRB_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20070161646A1,ccr5,16,CCR5_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20070185191A1,prostaglandin ep2 receptor,3,PE2R2_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20070185191A1,prostaglandin ep4 receptor,10,PE2R4_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20080051416A1,p38,5,MK14_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20080051416A1,p38α,31,MK14_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20080125424A1,calcium sensing receptor,113,CASR_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20080161371A1,δf508-cftr,26,CFTR_MOUSE
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20080242671A1,cathepsin k,63,CATK_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20080242671A1,cathepsin s,273,CATS_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20080306044A1,v1a receptor,68,V1AR_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20080306044A1,v2 receptor,65,V2R_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20090054452A1,hsp90,12,HS90A_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20090088569A1,dipeptidylpeptidase-iv (dpp-iv),6,
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20090170847A1,aurora kinase a,10,AURKA_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20090170847A1,c-jun n-terminal kinase-1 (jnk-1),6,MK08_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20090170847A1,cyclin-dependent kinase-2 (cdk-2),9,CDK2_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20090170847A1,extracellular signal-regulated kinase-1 (erk-1),3,MK03_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20090170847A1,glycogen synthase kinase-3 (gsk-3),12,GSK3B_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20090170847A1,kinase insert domain protein receptor (kdr),6,VGFR2_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20090170847A1,p38 mitogen activated protein kinase (mapk),3,MK14_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20090170847A1,pyruvate dehydrogenase kinase-1 (pdk-1),2,PDK1_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20090215822A1,mglur5,56,GRM5_RAT
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20090226379A1,m2 muscarinic receptor,2,ACM2_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20090226379A1,m3 muscarinic receptor,3,ACM3_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20090270611A1,histamine h4 receptor,177,HRH4_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20100016372A1,sglt1,27,SC5A1_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20100016372A1,sglt2,31,SC5A2_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20100178294A1,bace1,4,BACE1_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20100197697A1,nk3 receptor,40,NK3R_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20100240644A1,renin,3,RENI_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20120022058A1,mineralocorticoid receptor (mr),64,MCR_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20120046266A1,hsp90,38,HS90A_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20120135089A1,mdm2,2,MDM2_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20120142735A1,tryptase,26,TRYB1_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20120214811A1,b-raf,26,BRAF_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20120214811A1,erk1/2,2,MK03_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20120220621A1,aurora a,6,AURKA_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20120220621A1,aurora b/incenp,6,AURKB_HUMAN;INCE_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20120220621A1,pde3a,3,PDE3A_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20120277220A1,camkiiδ,13,KCC2D_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20120288492A1,mtor,384,MTOR_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20120288492A1,pi3k,6,
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20120288492A1,pi3k p110α/p85α,90,P85A_HUMAN;PK3CA_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20120288492A1,pi3k p110β/p85α,89,P85A_HUMAN;PK3CB_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20120309800A1,cyp17,3,CP17A_RAT
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20120309800A1,cyp2c9;cyp2c19;cyp3a4,9,
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20120323012A1,melanogenesis pathway,4,
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20120323012A1,tyrosinase,2,TYRO_MOUSE
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20130005755A1,delta opioid receptor,12,OPRD_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20130005755A1,kappa opioid receptor,11,OPRK_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20130005755A1,mu opioid receptor,24,OPRM_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20130116228A1,aurora-1,3,AURKA_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20130116228A1,aurora-2,3,AURKB_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20130158027A1,nadph oxidase,29,CY24A_HUMAN;CY24B_HUMAN;NCF1_HUMAN;NCF2_HUMAN;NCF4_HUMAN;RAC1_HUMAN;RAC2_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20130172327A1,cathepsin c,139,CATC_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20130178505A1,cellular proliferation,136,
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20130178505A1,eif4e,2,IF4E_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20130203754A1,"translocator protein (tspo, 18kd)",14,TSPO_RAT
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20130210846A1,cdk1/cycb,11,CCNB1_HUMAN;CDK1_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20130210846A1,cdk2/cyce,11,CCNE1_HUMAN;CDK2_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20130210846A1,vegf receptor tyrosine kinase-2,10,VGFR2_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20130244958A1,mdm2,50,MDM2_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20130261103A1,btk,30,BTK_HUMAN;BTK_MOUSE
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20130338190A1,egfr,12,EGFR_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20130338190A1,her-2,12,ERBB2_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20130345272A1,β-secretase,18,BACE1_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20140121206A1,trpv4,168,TRPV4_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20140142115A1,kir1.1 channels,9,
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20140142115A1,renal outer medullary potassium (romk) channel (kir1.1),20,KCNJ1_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20140148433A1,soluble guanylate cyclase,192,
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20140221431A1,hdac1,76,HDAC1_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20140221431A1,hdacs,19,
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20140221431A1,herg potassium channel,2,KCNH2_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20140235633A1,hdac1,6,HDAC1_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20140235633A1,hdacs,21,
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20140235633A1,herg potassium channel,2,KCNH2_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20140275020A1,hkir1.1,22,KCNJ1_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20140275020A1,kir1.1 (romk),15,KCNJ1_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20140275711A1,parp-1,134,PARP1_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20140329831A1,dopamine d2 receptor,7,DRD2_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20140329831A1,dopamine d3 receptor,8,DRD3_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20140357639A1,pde10a,4,PDE10_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20140357641A1,ip receptor,10,PI2R_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20140357858A1,p2x4 receptor,11,P2RX4_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20150038416A1,glp-1r,378,GLP1R_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20150265613A1,11-beta-hydroxysteroid dehydrogenase type 1 enzyme,32,DHI1_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20150265613A1,11-beta-hydroxysteroid dehydrogenase type 2 enzyme,31,DHI2_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20160159816A1,mknk1,75,MKNK1_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20160166574A1,gcn2,28,E2AK4_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20160213652A1,pim-1,297,PIM1_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20160213652A1,pim1,35,PIM1_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20160213652A1,pim2,36,PIM2_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20160257657A1,androgen receptor,37,ANDR_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20160296506A1,phospholipase d1,3,PLD1_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20160296506A1,phospholipase d2,3,PLD2_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20160296506A1,pld1,3,PLD1_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20160296506A1,pld2,3,PLD2_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20160318935A1,btk,199,BTK_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20170313659A1,cftr,498,CFTR_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20180086760A1,ampc,6,
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20180086760A1,cmy-37,6,
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20180086760A1,ctx-m-15,6,
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20180086760A1,kpc-2,6,
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20180086760A1,oxa-1,6,
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20180086760A1,oxa-11,6,
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20180086760A1,oxa-15,6,
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20180086760A1,oxa-48,6,
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20180086760A1,p99 ampc,6,
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20180086760A1,shv-1,6,
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20180086760A1,tem-1,6,
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20180237441A1,perk,187,E2AK3_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20180250261A1,nanog,1,NANOG_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20180250261A1,stat3,1,STAT3_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20180250261A1,stk33,1,STK33_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20180291030A1,mdm2,54,MDM2_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20180297994A1,muscarinic m2 receptor,1554,ACM2_HUMAN;ACM2_RAT
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20180319742A1,cytochrome p450s,24,
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20180319742A1,herg,9,KCNH2_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20180319742A1,toll-like receptor-4 (tlr4),24,TLR4_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20190119273A1,flt3,2,FLT3_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20190119273A1,fms,2,CSF1R_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20190119273A1,kit,2,KIT_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20200190089A1,ca2+ channel,1,
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20200190089A1,dopamine transporter,1,SC6A3_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20200190089A1,na+ channel,1,
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20200190089A1,neutral sphingomyelinase 2,128,NSMA2_HUMAN;NSMA2_MOUSE
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20200190089A1,α1a adrenergic receptor,1,ADA1A_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20200308188A1,b-raf,2,BRAF_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20200308188A1,c-raf,1,RAF1_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20200308188A1,n-ras,1,RASN_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20200338073A1,il-22,5,IL22_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20200338073A1,jak1,45,JAK1_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20200338073A1,jak1/jak3,39,JAK1_HUMAN;JAK3_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20200338073A1,jak2,16,JAK2_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20200338073A1,jak3,45,JAK3_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20200338073A1,tyk2,16,TYK2_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20200338073A1,unspecified,164,
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20200347072A1,influenza a virus minigenome reporter,204,
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20200347072A1,influenza a/victoria/75 pa(1-209),29,
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20200347072A1,influenza virus neuraminidase,42,
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20200347078A1,mglur5,71,GRM5_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20200390733A1,transthyretin (ttr) wt,2,TTHY_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20200390733A1,transthyretin (ttr) y78f,3,TTHY_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20200399277A1,pde1a,16,PDE1A_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20200399277A1,pde1b,16,PDE1B_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20200399277A1,pde1c,16,PDE1C_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20200399277A1,pde3a,16,PDE3A_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20200399277A1,pde4d,16,PDE4D_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20200399277A1,pde6a/6b,16,PDE6A_HUMAN;PDE6B_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20200407363A1,ubiquitin specific protease 7,91,UBP7_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20210017156A1,cdk2;cyclin e1,287,CCNE1_HUMAN;CDK2_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20210017156A1,jak1,29,JAK1_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20210017156A1,jak2,29,JAK2_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20210070754A1,jak1,15,JAK1_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20210070754A1,jak2,15,JAK2_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20210070754A1,jak3,15,JAK3_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20210070754A1,tyk2,15,TYK2_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20210107906A1,cytochrome p450,18,
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20210107906A1,trk a,6,NTRK1_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20210107906A1,trk b,6,NTRK2_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20210107906A1,trk c,6,NTRK3_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20210115049A1,usp1,784,UBP1_HUMAN;UBP1_RAT
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20210130473A1,activin receptor-like kinase 5 (alk5),249,TGFR1_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20210130473A1,asgr1,6,ASGR1_HUMAN;ASGR1_RAT
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20210230148A1,ezh2,160,EZH2_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20210323982A1,yap/taz-tead,113,TEAD1_HUMAN;TEAD2_HUMAN;TEAD3_HUMAN;TEAD4_HUMAN;WWTR1_HUMAN;YAP1_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20210395242A1,ahr,23,AHR_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20210395242A1,cyp1a1,24,CP1A1_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20220017540A1,task-1,132,KCNK3_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20220017540A1,task-3,132,KCNK9_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20220056091A1,il-18 binding protein (il-18bp),2,I18BP_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20220056091A1,il-18 binding protein (il-18bp) isoform a,2,I18BP_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20220056091A1,il-18 receptor (il-18r),2,IL18R_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20220056091A1,il-18 receptor alpha subunit (il-18rα),2,IL18R_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20220056091A1,il-18 receptor alpha/beta heterodimer (il-18rα/β),2,
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20220073514A1,tgfβr1 (alk5),75,TGFR1_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20220074941A1,hsp90,7,HS90A_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20220213047A1,ngca,75,
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20230054473A1,egfr tmlrcs,93,EGFR_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20230086884A1,egfr,147,EGFR_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20230159453A1,norovirus protease,239,
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20230159453A1,sars2 protease,254,
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20240066132A1,agouti-related peptide,1,AGRP_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20240066132A1,apj,3,APJ_HUMAN;APJ_RAT
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20240066132A1,fgf23 receptor,1,
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20240066132A1,growth differentiation factor 15,40,GDF15_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20240066132A1,mc3r,1,MC3R_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20240066132A1,mc4r,1,MC4R_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20240066132A1,npff,16,NPFF_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20240066132A1,oxytocin receptor,4,OXYR_HUMAN;OXYR_RAT
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20240066132A1,prolactin-inducible protein,2,PIP_MOUSE
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20240066132A1,rxfp1,5,RXFP1_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20240083853A1,hsd17b13,255,DHB13_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20240083898A1,dgkα,15,DGKA_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20240083898A1,dgkζ,15,DGKZ_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20240327351A1,dcaf15,173,DCA15_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20240327351A1,dcaf15;rbm39,173,DCA15_HUMAN;RBM39_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20240327351A1,rbm39,8,RBM39_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20240360112A1,ccr2,2,CCR2_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20240360112A1,ccr5,2,CCR5_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20240360112A1,cyp1a2,1,CP1A2_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20240360112A1,cyp2c19,1,CP2CJ_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20240360112A1,cyp2c9,1,CP2C9_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20240360112A1,cyp2d6,1,CP2D6_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20240360112A1,cyp3a4,1,CP3A4_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20240382475A1,sos1,57,SOS1_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20250171452A1,"indoleamine 2,3-dioxygenase 1",51,I23O1_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20250171452A1,"indoleamine 2,3-dioxygenase 2",154,I23O2_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20250214991A1,crbn;ddb1,286,CRBN_HUMAN;DDB1_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20250214991A1,ikzf1,536,IKZF1_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20250214991A1,ikzf2,794,IKZF2_HUMAN
+qwen3-235b,qwen/qwen3-235b-a22b-2507,US20250277012A1,ferroportin,302,S40A1_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20020037893A1,nicotinic acetyl choline receptors,18,ACHA4_RAT;ACHB2_RAT
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20020183329A1,5-ht1a receptor,2,5HT1A_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20020183329A1,serotonin transporter,1,SC6A4_RAT
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20040092526A1,5-ht6 receptor,25,5HT6R_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20050277685A1,ppar delta,198,PPARD_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20050277685A1,ppar gamma,198,PPARG_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20050282811A1,histamine h3 receptors,20,HRH3_RAT
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20060063723A1,estrogen receptor alpha (erα),2,ESR1_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20060063723A1,estrogen receptor beta (erβ),2,ESR2_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20060135601A1,lxr alpha,2,NR1H3_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20060135601A1,lxr beta,2,NR1H2_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20060167035A1,ephb4,7,EPHB4_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20070037857A1,ghs-r 1a,114,GHSR_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20070037857A1,motilin receptor 1a (mtl-r1a),2,MTLR_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20070049587A1,coagulation factor xa,4,FA10_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20070161643A1,thrombin,1,THRB_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20070161646A1,ccr5,16,CCR5_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20070185191A1,prostaglandin ep2 receptor,3,PE2R2_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20070185191A1,prostaglandin ep4 receptor,10,PE2R4_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20080051416A1,p38,5,MK14_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20080051416A1,p38α,31,MK14_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20080125424A1,calcium sensing receptor,113,CASR_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20080161371A1,δf508-cftr,26,CFTR_MOUSE
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20080242671A1,cathepsin k,63,CATK_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20080242671A1,cathepsin s,273,CATS_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20080306044A1,v1a receptor,68,V1AR_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20080306044A1,v2 receptor,65,V2R_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20090054452A1,hsp90,12,HS90A_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20090088569A1,dipeptidylpeptidase-iv (dpp-iv),6,DPP4_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20090170847A1,aurora kinase a,10,AURKA_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20090170847A1,c-jun n-terminal kinase-1 (jnk-1),6,MK08_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20090170847A1,cyclin-dependent kinase-2 (cdk-2),9,CDK2_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20090170847A1,extracellular signal-regulated kinase-1 (erk-1),3,MK03_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20090170847A1,glycogen synthase kinase-3 (gsk-3),12,GSK3B_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20090170847A1,kinase insert domain protein receptor (kdr),6,VGFR2_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20090170847A1,p38 mitogen activated protein kinase (mapk),3,MK14_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20090170847A1,pyruvate dehydrogenase kinase-1 (pdk-1),2,PDK1_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20090215822A1,mglur5,56,GRM5_RAT
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20090226379A1,m2 muscarinic receptor,2,ACM2_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20090226379A1,m3 muscarinic receptor,3,ACM3_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20090270611A1,histamine h4 receptor,177,HRH4_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20100016372A1,sglt1,27,SC5A1_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20100016372A1,sglt2,31,SC5A2_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20100178294A1,bace1,4,BACE1_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20100197697A1,nk3 receptor,40,NK3R_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20100240644A1,renin,3,RENI_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20120022058A1,mineralocorticoid receptor (mr),64,
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20120046266A1,hsp90,38,HS90A_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20120135089A1,mdm2,2,MDM2_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20120142735A1,tryptase,26,TRYB1_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20120214811A1,b-raf,26,BRAF_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20120214811A1,erk1/2,2,
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20120220621A1,aurora a,6,AURKA_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20120220621A1,aurora b/incenp,6,AURKB_HUMAN;INCE_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20120220621A1,pde3a,3,PDE3A_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20120277220A1,camkiiδ,13,KCC2D_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20120288492A1,mtor,384,MTOR_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20120288492A1,pi3k,6,
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20120288492A1,pi3k p110α/p85α,90,P85A_HUMAN;PK3CA_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20120288492A1,pi3k p110β/p85α,89,P85A_HUMAN;PK3CB_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20120309800A1,cyp17,3,CP17A_RAT
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20120309800A1,cyp2c9;cyp2c19;cyp3a4,9,
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20120323012A1,melanogenesis pathway,4,
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20120323012A1,tyrosinase,2,TYRO_MOUSE
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20130005755A1,delta opioid receptor,12,OPRD_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20130005755A1,kappa opioid receptor,11,OPRK_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20130005755A1,mu opioid receptor,24,OPRM_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20130116228A1,aurora-1,3,AURKA_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20130116228A1,aurora-2,3,AURKB_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20130158027A1,nadph oxidase,29,CY24A_HUMAN;CY24B_HUMAN;NCF1_HUMAN;NCF2_HUMAN;NCF4_HUMAN;RAC1_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20130172327A1,cathepsin c,139,CATC_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20130178505A1,cellular proliferation,136,
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20130178505A1,eif4e,2,IF4E_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20130203754A1,"translocator protein (tspo, 18kd)",14,
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20130210846A1,cdk1/cycb,11,CCNB1_HUMAN;CDK1_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20130210846A1,cdk2/cyce,11,CCNE1_HUMAN;CDK2_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20130210846A1,vegf receptor tyrosine kinase-2,10,VGFR2_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20130244958A1,mdm2,50,MDM2_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20130261103A1,btk,30,BTK_HUMAN;BTK_MOUSE
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20130338190A1,egfr,12,EGFR_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20130338190A1,her-2,12,ERBB2_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20130345272A1,β-secretase,18,BACE1_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20140121206A1,trpv4,168,TRPV4_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20140142115A1,kir1.1 channels,9,
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20140142115A1,renal outer medullary potassium (romk) channel (kir1.1),20,KCNJ1_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20140148433A1,soluble guanylate cyclase,192,GCYA1_HUMAN;GCYA2_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20140221431A1,hdac1,76,HDAC1_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20140221431A1,hdacs,19,
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20140221431A1,herg potassium channel,2,KCNH2_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20140235633A1,hdac1,6,HDAC1_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20140235633A1,hdacs,21,
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20140235633A1,herg potassium channel,2,KCNH2_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20140275020A1,hkir1.1,22,KCNJ1_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20140275020A1,kir1.1 (romk),15,KCNJ1_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20140275711A1,parp-1,134,PARP1_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20140329831A1,dopamine d2 receptor,7,DRD2_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20140329831A1,dopamine d3 receptor,8,DRD3_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20140357639A1,pde10a,4,PDE10_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20140357641A1,ip receptor,10,PI2R_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20140357858A1,p2x4 receptor,11,P2RX4_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20150038416A1,glp-1r,378,GLP1R_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20150265613A1,11-beta-hydroxysteroid dehydrogenase type 1 enzyme,32,DHI1_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20150265613A1,11-beta-hydroxysteroid dehydrogenase type 2 enzyme,31,DHI2_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20160159816A1,mknk1,75,MKNK1_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20160166574A1,gcn2,28,E2AK4_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20160213652A1,pim-1,297,PIM1_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20160213652A1,pim1,35,PIM1_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20160213652A1,pim2,36,PIM2_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20160257657A1,androgen receptor,37,ANDR_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20160296506A1,phospholipase d1,3,PLD1_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20160296506A1,phospholipase d2,3,PLD2_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20160296506A1,pld1,3,PLD1_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20160296506A1,pld2,3,PLD2_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20160318935A1,btk,199,BTK_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20170313659A1,cftr,498,CFTR_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20180086760A1,ampc,6,
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20180086760A1,cmy-37,6,
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20180086760A1,ctx-m-15,6,
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20180086760A1,kpc-2,6,
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20180086760A1,oxa-1,6,
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20180086760A1,oxa-11,6,
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20180086760A1,oxa-15,6,
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20180086760A1,oxa-48,6,
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20180086760A1,p99 ampc,6,
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20180086760A1,shv-1,6,
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20180086760A1,tem-1,6,
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20180237441A1,perk,187,E2AK3_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20180250261A1,nanog,1,NANOG_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20180250261A1,stat3,1,STAT3_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20180250261A1,stk33,1,STK33_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20180291030A1,mdm2,54,MDM2_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20180297994A1,muscarinic m2 receptor,1554,ACM2_HUMAN;ACM2_RAT
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20180319742A1,cytochrome p450s,24,
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20180319742A1,herg,9,KCNH2_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20180319742A1,toll-like receptor-4 (tlr4),24,TLR4_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20190119273A1,flt3,2,FLT3_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20190119273A1,fms,2,CSF1R_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20190119273A1,kit,2,KIT_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20200190089A1,ca2+ channel,1,
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20200190089A1,dopamine transporter,1,SC6A3_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20200190089A1,na+ channel,1,
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20200190089A1,neutral sphingomyelinase 2,128,NSMA2_HUMAN;NSMA2_MOUSE
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20200190089A1,α1a adrenergic receptor,1,ADA1A_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20200308188A1,b-raf,2,BRAF_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20200308188A1,c-raf,1,RAF1_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20200308188A1,n-ras,1,RASN_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20200338073A1,il-22,5,IL22_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20200338073A1,jak1,45,JAK1_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20200338073A1,jak1/jak3,39,JAK1_HUMAN;JAK3_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20200338073A1,jak2,16,JAK2_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20200338073A1,jak3,45,JAK3_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20200338073A1,tyk2,16,TYK2_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20200338073A1,unspecified,164,
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20200347072A1,influenza a virus minigenome reporter,204,
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20200347072A1,influenza a/victoria/75 pa(1-209),29,
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20200347072A1,influenza virus neuraminidase,42,
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20200347078A1,mglur5,71,GRM5_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20200390733A1,transthyretin (ttr) wt,2,TTHY_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20200390733A1,transthyretin (ttr) y78f,3,TTHY_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20200399277A1,pde1a,16,PDE1A_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20200399277A1,pde1b,16,PDE1B_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20200399277A1,pde1c,16,PDE1C_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20200399277A1,pde3a,16,PDE3A_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20200399277A1,pde4d,16,PDE4D_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20200399277A1,pde6a/6b,16,PDE6A_HUMAN;PDE6B_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20200407363A1,ubiquitin specific protease 7,91,UBP7_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20210017156A1,cdk2;cyclin e1,287,CCNE1_HUMAN;CDK2_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20210017156A1,jak1,29,JAK1_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20210017156A1,jak2,29,JAK2_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20210070754A1,jak1,15,JAK1_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20210070754A1,jak2,15,JAK2_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20210070754A1,jak3,15,JAK3_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20210070754A1,tyk2,15,TYK2_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20210107906A1,cytochrome p450,18,
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20210107906A1,trk a,6,NTRK1_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20210107906A1,trk b,6,NTRK2_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20210107906A1,trk c,6,NTRK3_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20210115049A1,usp1,784,UBP1_HUMAN;UBP1_RAT
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20210130473A1,activin receptor-like kinase 5 (alk5),249,
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20210130473A1,asgr1,6,ASGR1_HUMAN;ASGR1_RAT
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20210230148A1,ezh2,160,EZH2_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20210323982A1,yap/taz-tead,113,TEAD1_HUMAN;TEAD2_HUMAN;TEAD3_HUMAN;TEAD4_HUMAN;WWTR1_HUMAN;YAP1_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20210395242A1,ahr,23,AHR_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20210395242A1,cyp1a1,24,CP1A1_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20220017540A1,task-1,132,KCNK3_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20220017540A1,task-3,132,KCNK9_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20220056091A1,il-18 binding protein (il-18bp),2,I18BP_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20220056091A1,il-18 binding protein (il-18bp) isoform a,2,I18BP_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20220056091A1,il-18 receptor (il-18r),2,
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20220056091A1,il-18 receptor alpha subunit (il-18rα),2,IL18R_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20220056091A1,il-18 receptor alpha/beta heterodimer (il-18rα/β),2,
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20220073514A1,tgfβr1 (alk5),75,
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20220074941A1,hsp90,7,HS90A_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20220213047A1,ngca,75,
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20230054473A1,egfr tmlrcs,93,EGFR_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20230086884A1,egfr,147,EGFR_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20230159453A1,norovirus protease,239,
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20230159453A1,sars2 protease,254,
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20240066132A1,agouti-related peptide,1,AGRP_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20240066132A1,apj,3,APJ_HUMAN;APJ_RAT
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20240066132A1,fgf23 receptor,1,FGFR1_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20240066132A1,growth differentiation factor 15,40,GDF15_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20240066132A1,mc3r,1,MC3R_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20240066132A1,mc4r,1,MC4R_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20240066132A1,npff,16,NPFF_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20240066132A1,oxytocin receptor,4,OXYR_HUMAN;OXYR_RAT
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20240066132A1,prolactin-inducible protein,2,PIP_MOUSE
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20240066132A1,rxfp1,5,RXFP1_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20240083853A1,hsd17b13,255,DHB13_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20240083898A1,dgkα,15,DGKA_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20240083898A1,dgkζ,15,DGKZ_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20240327351A1,dcaf15,173,DCA15_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20240327351A1,dcaf15;rbm39,173,
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20240327351A1,rbm39,8,RBM39_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20240360112A1,ccr2,2,CCR2_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20240360112A1,ccr5,2,CCR5_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20240360112A1,cyp1a2,1,CP1A2_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20240360112A1,cyp2c19,1,CP2CJ_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20240360112A1,cyp2c9,1,CP2C9_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20240360112A1,cyp2d6,1,CP2D6_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20240360112A1,cyp3a4,1,CP3A4_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20240382475A1,sos1,57,SOS1_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20250171452A1,"indoleamine 2,3-dioxygenase 1",51,I23O1_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20250171452A1,"indoleamine 2,3-dioxygenase 2",154,I23O2_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20250214991A1,crbn;ddb1,286,CRBN_HUMAN;DDB1_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20250214991A1,ikzf1,536,IKZF1_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20250214991A1,ikzf2,794,IKZF2_HUMAN
+deepseek-v3.1,deepseek/deepseek-chat-v3.1,US20250277012A1,ferroportin,302,S40A1_HUMAN
