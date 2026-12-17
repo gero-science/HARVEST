@@ -1,0 +1,57 @@
+cff-version: 1.2.0
+message: "If you use the HARVEST dataset or code, please cite the paper below."
+title: "HARVEST: small-molecule bioactivity dataset extracted from USPTO patents with agentic LLMs"
+type: dataset
+authors:
+  - family-names: "Shepard"
+    given-names: "V."
+  - family-names: "Musin"
+    given-names: "A."
+  - family-names: "Chebykina"
+    given-names: "K."
+  - family-names: "Zeninskaya"
+    given-names: "N. A."
+  - family-names: "Mistryukova"
+    given-names: "L."
+  - family-names: "Avchaciov"
+    given-names: "K."
+  - family-names: "Fedichev"
+    given-names: "Peter O."
+    affiliation: "Gero"
+repository-code: "https://github.com/gero-science/HARVEST"
+license: CC-BY-4.0
+keywords:
+  - bioactivity
+  - small molecules
+  - drug discovery
+  - patents
+  - USPTO
+  - BindingDB
+  - ChEMBL
+  - large language models
+  - cheminformatics
+# TODO when the peer-reviewed paper is published: replace this block with the
+# journal article (type: article, journal, year, volume, pages, doi), confirm the
+# final title and author list, and keep the bioRxiv preprint under "references".
+preferred-citation:
+  type: article
+  title: "HARVEST: Unlocking the Dark Bioactivity Data of Pharmaceutical Patents via Agentic AI"
+  journal: "bioRxiv"
+  year: 2026
+  doi: "10.64898/2026.03.15.711910"
+  authors:
+    - family-names: "Shepard"
+      given-names: "V."
+    - family-names: "Musin"
+      given-names: "A."
+    - family-names: "Chebykina"
+      given-names: "K."
+    - family-names: "Zeninskaya"
+      given-names: "N. A."
+    - family-names: "Mistryukova"
+      given-names: "L."
+    - family-names: "Avchaciov"
+      given-names: "K."
+    - family-names: "Fedichev"
+      given-names: "Peter O."
+      affiliation: "Gero"

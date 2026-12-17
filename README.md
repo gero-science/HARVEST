@@ -1,8 +1,10 @@
-# HARVEST
+# HARVEST: a dataset of small-molecule bioactivity extracted from patents
+
+HARVEST is an open dataset of about 3 million protein-ligand bioactivity records for small molecules, extracted from USPTO patents with agentic LLMs. It follows the BindingDB table layout and complements BindingDB, ChEMBL and PubChem with data that never appeared in papers.
 
 **HARVEST** (High-throughput Automated extRaction of bioactivity from patentS using agenTic LLMs) is a multi-agent LLM system for automated extraction of protein-ligand bioactivity data from USPTO patents. The pipeline processes patent documents through specialized agents for assay identification, bioactivity extraction, compound name resolution, chemical structure resolution, and protein mapping to UniProt identifiers.
 
-From 43,187 USPTO patents, HARVEST extracted 3.15 million activity records, identifying 326,342 novel molecular scaffolds and 967 protein targets absent from existing databases like BindingDB.
+HARVEST processed 164,877 USPTO patents. It extracted 3.15 million activity records from 43,187 of them. It identified 326,342 novel molecular scaffolds and 967 protein targets absent from existing databases like BindingDB.
 
 ![HARVEST Pipeline](imgs/harvest_pipeline.png)
 
